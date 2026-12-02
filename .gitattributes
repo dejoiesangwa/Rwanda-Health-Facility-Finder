@@ -1,0 +1,15 @@
+# Keep authored text consistent across Windows and GitHub.
+.gitattributes text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.geojson text eol=lf
+*.sql text eol=lf
+*.gitkeep text eol=lf
+
+# Raw evidence must retain the exact downloaded bytes and published checksums.
+data/raw/rwanda.csv binary
+data/raw/hdx_package_metadata.json binary
+data/raw/reference/*.geojson binary
+data/raw/reference/geoboundaries_package_metadata.json binary

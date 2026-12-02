@@ -1,5 +1,12 @@
-# Optional Python utilities
+# Python dataset utility
 
-Python may be used only for reproducible dataset profiling or loading support
-when it provides a clear benefit. Oracle SQL and PL/SQL remain responsible for
-the assessed database logic. No Python utility is included in Build Phase 1.
+`profile_dataset.py` verifies the expected Rwanda Healthsites schema, profiles
+the raw source, performs a deterministic point-in-polygon join to Rwanda ADM1
+and ADM2 reference boundaries, adds transparent quality flags and writes the
+prepared CSV.
+
+The script uses only the Python standard library. It does not modify the raw
+files or invent missing facility information.
+
+Oracle SQL and PL/SQL will remain responsible for the assessed database logic.
+This utility is limited to reproducible source preparation.

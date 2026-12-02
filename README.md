@@ -15,11 +15,13 @@ review workflow.
 
 ## Current status
 
-**Build Phase 1 — Project foundation**
+**Build Phase 2 — Dataset verification and preparation**
 
-The repository structure, project scope, build roadmap and requirements
-traceability are established. Dataset download and verification begin in Build
-Phase 2. No database or application implementation is claimed at this stage.
+The repository foundation and dataset milestone are complete. The official raw
+files, metadata and checksums are preserved; a reproducible Python utility
+profiles the source and creates the prepared import candidate. Database design
+begins in Build Phase 3. No Oracle schema or application implementation is
+claimed at this stage.
 
 See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the milestone checklist.
 
@@ -38,17 +40,26 @@ The system is a **directory and listing-verification prototype**. It is not a
 hospital-management, patient-record, appointment, pharmacy-inventory or
 emergency-response system.
 
-## Planned data source
+## Verified data sources
 
-The proposal identifies the public **Rwanda Healthsites** dataset published on
+The primary source is the public **Rwanda Healthsites** dataset published on
 the Humanitarian Data Exchange:
 
 <https://data.humdata.org/dataset/rwanda-healthsites>
 
-The proposal reported 1,359 records and an Open Database Licence (ODbL). Those
-details are preliminary until Build Phase 2 independently verifies the current
-download, licence, checksum, columns and row count. The original source file
-will be preserved unchanged in `data/raw/`.
+The verified CSV contains 1,359 records and 35 source columns and is identified
+by HDX as Open Database Licence (ODbL) data. Its published MD5 matches the
+downloaded file. The original source is preserved unchanged in `data/raw/`.
+
+Because locality text is missing for almost every facility, the preparation
+process also uses openly licensed simplified Rwanda ADM1 and ADM2 boundaries
+from geoBoundaries. A deterministic spatial join assigns all 1,254 facilities
+with coordinates to one of 5 provinces and 30 districts. The 105 facilities
+without coordinates remain unassigned rather than receiving guessed locations.
+
+See [the dataset card](docs/02_dataset/dataset_card.md) and
+[data-quality report](docs/02_dataset/data_quality_report.md) for evidence and
+limitations.
 
 ## Technology
 

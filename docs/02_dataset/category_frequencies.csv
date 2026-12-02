@@ -1,0 +1,36 @@
+column_name,value,record_count,record_percent
+osm_type,node,1254,92.27
+osm_type,way,105,7.73
+amenity,hospital,751,55.26
+amenity,pharmacy,479,35.25
+amenity,clinic,98,7.21
+amenity,doctors,15,1.10
+amenity,dentist,3,0.22
+amenity,drugstore,1,0.07
+healthcare,pharmacy,132,9.71
+healthcare,hospital,109,8.02
+healthcare,clinic,18,1.32
+healthcare,laboratory,7,0.52
+healthcare,alternative,2,0.15
+healthcare,dentist,2,0.15
+healthcare,doctor,2,0.15
+healthcare,centre,1,0.07
+healthcare,physiotherapist,1,0.07
+operator_type,public,7,0.52
+operator_type,private,6,0.44
+operator_type,government,1,0.07
+operator_type,government_facility-public,1,0.07
+dispensing,no,66,4.86
+dispensing,yes,21,1.55
+dispensing,Comptoir Pharmaceutique Ltd.,1,0.07
+wheelchair,yes,102,7.51
+wheelchair,no,8,0.59
+wheelchair,limited,2,0.15
+emergency,yes,10,0.74
+emergency,no,3,0.22
+addr_city,Kigali,3,0.22
+addr_city,Gahini,1,0.07
+addr_city,kigali,1,0.07
+addr_city,Kigali city,1,0.07
+addr_city,Murambi,1,0.07
+addr_city,Rwamagana,1,0.07

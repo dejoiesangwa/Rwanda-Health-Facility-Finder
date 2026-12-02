@@ -1,0 +1,272 @@
+{
+  "profile_version": "1.0",
+  "input_file": "rwanda.csv",
+  "file_size_bytes": 247283,
+  "md5": "0bc437991bd1937c545a2e77111111e4",
+  "sha256": "4a056c8b7d34a4e27c54e809bfa566d3f4e2f14aaa66e8fba2a87c91479dfa56",
+  "reference_boundaries": {
+    "adm1": {
+      "input_file": "geoBoundaries-RWA-ADM1_simplified.geojson",
+      "sha256": "426c73767ed4bed8b2d92890eaeb2ce8906d5f07e9367dba3330077abcdcc383",
+      "feature_count": 5
+    },
+    "adm2": {
+      "input_file": "geoBoundaries-RWA-ADM2_simplified.geojson",
+      "sha256": "56b0995c7a7735847659b766e00c5cfa29b1b3a197f231dc396f399948c46c09",
+      "feature_count": 30
+    }
+  },
+  "record_count": 1359,
+  "column_count": 35,
+  "columns": [
+    "X",
+    "Y",
+    "osm_id",
+    "osm_type",
+    "completeness",
+    "amenity",
+    "healthcare",
+    "name",
+    "operator",
+    "source",
+    "speciality",
+    "operator_type",
+    "operational_status",
+    "opening_hours",
+    "beds",
+    "staff_doctors",
+    "staff_nurses",
+    "health_amenity_type",
+    "dispensing",
+    "wheelchair",
+    "emergency",
+    "insurance",
+    "water_source",
+    "electricity",
+    "is_in_health_area",
+    "is_in_health_zone",
+    "url",
+    "addr_housenumber",
+    "addr_street",
+    "addr_postcode",
+    "addr_city",
+    "changeset_id",
+    "changeset_version",
+    "changeset_timestamp",
+    "uuid"
+  ],
+  "blank_counts": {
+    "X": 105,
+    "Y": 105,
+    "osm_id": 0,
+    "osm_type": 0,
+    "completeness": 0,
+    "amenity": 12,
+    "healthcare": 1085,
+    "name": 58,
+    "operator": 1344,
+    "source": 1344,
+    "speciality": 1342,
+    "operator_type": 1344,
+    "operational_status": 1359,
+    "opening_hours": 1354,
+    "beds": 1359,
+    "staff_doctors": 1359,
+    "staff_nurses": 1359,
+    "health_amenity_type": 1359,
+    "dispensing": 1271,
+    "wheelchair": 1247,
+    "emergency": 1346,
+    "insurance": 1359,
+    "water_source": 1359,
+    "electricity": 1359,
+    "is_in_health_area": 1359,
+    "is_in_health_zone": 1359,
+    "url": 1359,
+    "addr_housenumber": 1349,
+    "addr_street": 1341,
+    "addr_postcode": 1357,
+    "addr_city": 1351,
+    "changeset_id": 0,
+    "changeset_version": 0,
+    "changeset_timestamp": 0,
+    "uuid": 0
+  },
+  "unique_nonblank_counts": {
+    "X": 1236,
+    "Y": 1236,
+    "osm_id": 1359,
+    "osm_type": 2,
+    "completeness": 9,
+    "amenity": 6,
+    "healthcare": 9,
+    "name": 1238,
+    "operator": 15,
+    "source": 6,
+    "speciality": 10,
+    "operator_type": 4,
+    "operational_status": 0,
+    "opening_hours": 3,
+    "beds": 0,
+    "staff_doctors": 0,
+    "staff_nurses": 0,
+    "health_amenity_type": 0,
+    "dispensing": 3,
+    "wheelchair": 3,
+    "emergency": 2,
+    "insurance": 0,
+    "water_source": 0,
+    "electricity": 0,
+    "is_in_health_area": 0,
+    "is_in_health_zone": 0,
+    "url": 0,
+    "addr_housenumber": 8,
+    "addr_street": 15,
+    "addr_postcode": 2,
+    "addr_city": 6,
+    "changeset_id": 181,
+    "changeset_version": 7,
+    "changeset_timestamp": 185,
+    "uuid": 1359
+  },
+  "numeric_profile": {
+    "X": {
+      "parsed_count": 1254,
+      "parse_error_count": 0,
+      "minimum": "28.8743709426794",
+      "maximum": "30.8255862196338"
+    },
+    "Y": {
+      "parsed_count": 1254,
+      "parse_error_count": 0,
+      "minimum": "-2.78035326410404",
+      "maximum": "-1.12541764485158"
+    },
+    "completeness": {
+      "parsed_count": 1359,
+      "parse_error_count": 0,
+      "minimum": "6.25",
+      "maximum": "31.25"
+    },
+    "beds": {
+      "parsed_count": 0,
+      "parse_error_count": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "staff_doctors": {
+      "parsed_count": 0,
+      "parse_error_count": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "staff_nurses": {
+      "parsed_count": 0,
+      "parse_error_count": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "changeset_id": {
+      "parsed_count": 1359,
+      "parse_error_count": 0,
+      "minimum": "8997714",
+      "maximum": "189604414"
+    },
+    "changeset_version": {
+      "parsed_count": 1359,
+      "parse_error_count": 0,
+      "minimum": "1",
+      "maximum": "7"
+    }
+  },
+  "timestamp_profile": {
+    "parsed_count": 1359,
+    "parse_error_count": 0,
+    "minimum": "2011-08-12T16:40:49+00:00",
+    "maximum": "2026-09-26T20:14:09+00:00"
+  },
+  "duplicates": {
+    "uuid": {
+      "duplicate_groups": 0,
+      "rows_in_duplicate_groups": 0,
+      "extra_rows_beyond_first": 0
+    },
+    "osm_key": {
+      "duplicate_groups": 0,
+      "rows_in_duplicate_groups": 0,
+      "extra_rows_beyond_first": 0
+    },
+    "coordinates": {
+      "duplicate_groups": 5,
+      "rows_in_duplicate_groups": 23,
+      "extra_rows_beyond_first": 18
+    },
+    "normalized_name": {
+      "duplicate_groups": 69,
+      "rows_in_duplicate_groups": 146,
+      "extra_rows_beyond_first": 77
+    },
+    "exact_source_row": {
+      "duplicate_groups": 0,
+      "rows_in_duplicate_groups": 0,
+      "extra_rows_beyond_first": 0
+    }
+  },
+  "quality": {
+    "rows_with_one_or_more_flags": 1357,
+    "rows_without_flags": 2,
+    "flag_counts": {
+      "MISSING_COORDINATES": 105,
+      "MISSING_DIRECTORY_NAME": 58,
+      "MISSING_SOURCE_LOCALITY": 1351,
+      "MISSING_STREET_ADDRESS": 1339
+    }
+  },
+  "location_enrichment": {
+    "coordinate_rows": 1254,
+    "rows_assigned_province_and_district": 1254,
+    "coordinate_rows_outside_reference_boundaries": 0,
+    "unique_provinces": 5,
+    "unique_districts": 30,
+    "province_counts": {
+      "City of Kigali": 543,
+      "Eastern Province": 174,
+      "Northern Province": 129,
+      "Southern Province": 207,
+      "Western Province": 201
+    },
+    "district_counts": {
+      "Bugesera": 27,
+      "Burera": 25,
+      "Gakenke": 26,
+      "Gasabo": 265,
+      "Gatsibo": 19,
+      "Gicumbi": 22,
+      "Gisagara": 20,
+      "Huye": 44,
+      "Kamonyi": 19,
+      "Karongi": 32,
+      "Kayonza": 29,
+      "Kicukiro": 158,
+      "Kirehe": 17,
+      "Muhanga": 38,
+      "Musanze": 35,
+      "Ngoma": 22,
+      "Ngororero": 17,
+      "Nyabihu": 19,
+      "Nyagatare": 33,
+      "Nyamagabe": 20,
+      "Nyamasheke": 32,
+      "Nyanza": 28,
+      "Nyarugenge": 120,
+      "Nyaruguru": 16,
+      "Rubavu": 44,
+      "Ruhango": 22,
+      "Rulindo": 21,
+      "Rusizi": 34,
+      "Rutsiro": 23,
+      "Rwamagana": 27
+    }
+  },
+  "prepared_output": "rwanda_healthsites_prepared.csv"
+}

@@ -1,0 +1,59 @@
+{
+  "manifest_version": "1.0",
+  "retrieved_on": "2026-12-02",
+  "primary_dataset": {
+    "title": "Rwanda Healthsites",
+    "publisher": "Open Healthsite Consulting",
+    "catalogue": "Humanitarian Data Exchange",
+    "dataset_url": "https://data.humdata.org/dataset/rwanda-healthsites",
+    "package_api_url": "https://data.humdata.org/api/action/package_show?id=rwanda-healthsites",
+    "resource_id": "752482cc-e7a0-4898-8653-113d0373fba6",
+    "resource_name": "rwanda-healthsites-csv",
+    "resource_last_modified": "2026-09-29T17:07:15.415771",
+    "download_url": "https://data.humdata.org/dataset/67ca8390-678a-4eb0-8c06-a12d86df1033/resource/752482cc-e7a0-4898-8653-113d0373fba6/download/rwanda.csv",
+    "local_file": "data/raw/rwanda.csv",
+    "metadata_file": "data/raw/hdx_package_metadata.json",
+    "license_id": "ODbL",
+    "license_title": "Open Database Licence",
+    "file_size_bytes": 247283,
+    "published_md5": "0bc437991bd1937c545a2e77111111e4",
+    "verified_md5": "0bc437991bd1937c545a2e77111111e4",
+    "verified_sha256": "4a056c8b7d34a4e27c54e809bfa566d3f4e2f14aaa66e8fba2a87c91479dfa56",
+    "record_count": 1359,
+    "column_count": 35
+  },
+  "reference_dataset": {
+    "title": "Rwanda - Subnational Administrative Boundaries",
+    "publisher": "geoBoundaries",
+    "catalogue": "Humanitarian Data Exchange",
+    "dataset_url": "https://data.humdata.org/dataset/geoboundaries-admin-boundaries-for-rwanda",
+    "package_api_url": "https://data.humdata.org/api/action/package_show?id=geoboundaries-admin-boundaries-for-rwanda",
+    "metadata_file": "data/raw/reference/geoboundaries_package_metadata.json",
+    "license_id": "hdx-odc-odbl",
+    "license_title": "Open Database License (ODC-ODbL)",
+    "resources": [
+      {
+        "level": "ADM1",
+        "resource_id": "688db306-9a46-4cdb-827f-ddcfdc322fd0",
+        "resource_last_modified": "2025-08-26T11:42:05",
+        "download_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RWA/ADM1/geoBoundaries-RWA-ADM1_simplified.geojson",
+        "local_file": "data/raw/reference/geoBoundaries-RWA-ADM1_simplified.geojson",
+        "file_size_bytes": 132231,
+        "published_sha256": "426c73767ed4bed8b2d92890eaeb2ce8906d5f07e9367dba3330077abcdcc383",
+        "verified_sha256": "426c73767ed4bed8b2d92890eaeb2ce8906d5f07e9367dba3330077abcdcc383",
+        "feature_count": 5
+      },
+      {
+        "level": "ADM2",
+        "resource_id": "942abc01-84e5-489d-81a1-e80fb038517c",
+        "resource_last_modified": "2025-08-26T11:42:06",
+        "download_url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RWA/ADM2/geoBoundaries-RWA-ADM2_simplified.geojson",
+        "local_file": "data/raw/reference/geoBoundaries-RWA-ADM2_simplified.geojson",
+        "file_size_bytes": 289074,
+        "published_sha256": "56b0995c7a7735847659b766e00c5cfa29b1b3a197f231dc396f399948c46c09",
+        "verified_sha256": "56b0995c7a7735847659b766e00c5cfa29b1b3a197f231dc396f399948c46c09",
+        "feature_count": 30
+      }
+    ]
+  }
+}
