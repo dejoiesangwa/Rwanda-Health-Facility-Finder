@@ -1,6 +1,6 @@
 # Oracle SQL and PL/SQL
 
-Scripts will be added in execution order:
+Scripts are organized in execution order:
 
 1. `00_environment/` — PDB, users, roles and tablespaces
 2. `01_schema/` — normalized tables, constraints, sequences and indexes
@@ -11,4 +11,6 @@ Scripts will be added in execution order:
 7. `06_views/` — reporting and APEX-facing views
 8. `07_tests/` — executable database verification
 
-No database implementation is included in Build Phase 1.
+Build Phase 4 completes `00_environment/` with an existing-PDB installer,
+optional dedicated-PDB creation, least-privilege users and roles, verification
+and guarded cleanup. Schema DDL begins in Build Phase 5.

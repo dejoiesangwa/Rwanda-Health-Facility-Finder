@@ -7,5 +7,6 @@ lecturer requirement.
 - `01_foundation/` — scope, decisions, conventions, roadmap and traceability
 - `02_dataset/` — source evidence, dataset card, profile and cleaning report
 - `03_design/` — requirements, workflows, ERD, normalization and dictionary
+- `04_environment/` — Oracle PDB, users, roles, storage and execution evidence
 - `04_testing/` — test plans, results, security and performance evidence
 - `05_presentation/` — user guide, slides and live-demo materials

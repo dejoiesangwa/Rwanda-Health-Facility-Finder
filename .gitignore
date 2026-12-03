@@ -21,6 +21,13 @@ venv/
 *.dmp
 *.tmp
 *.bak
+*.out
+*.lst
+tnsnames.ora
+sqlnet.ora
+listener.ora
+sql/00_environment/local/
+connection.local.sql
 
 # Editors and operating systems
 .idea/

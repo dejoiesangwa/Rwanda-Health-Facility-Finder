@@ -25,7 +25,8 @@ Final object names are approved during database design before DDL is written.
 
 ## Data rules
 
-- `data/raw/` contains an unchanged, attributable source download.
+- `data/raw/` contains the immutable, attributable 600-record project extract,
+  full-source checksum evidence and selection manifest.
 - `data/processed/` contains reproducible derived data only.
 - Every transformation is documented; no missing facility fact is invented.
 - Dataset counts, rejected records and load counts must reconcile.

@@ -1,4 +1,7 @@
 # Test area
 
-This directory will hold cross-component test plans and reproducible test
-evidence. Executable Oracle-specific tests belong in `sql/07_tests/`.
+This directory contains cross-component repository tests and reproducible test
+controls. `verify_phase2.py` and `verify_phase3.py` reconcile the real dataset
+and approved design. `verify_phase4.py` statically checks the Oracle environment
+scripts, secret controls and guarded cleanup. Executable Oracle-specific tests
+belong in `sql/07_tests/`.

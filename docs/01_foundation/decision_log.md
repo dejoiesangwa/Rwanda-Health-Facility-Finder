@@ -22,11 +22,12 @@
 | D-018 | 2026-12-03 | Use APEX reports as primary search and keep the map optional | Ensures the examination demo works without external map tiles | Locked |
 | D-019 | 2026-12-03 | Route application changes through PL/SQL packages | Keeps validation, restrictions, transactions and auditing in the assessed technology | Locked |
 | D-020 | 2026-12-03 | Use exactly 600 real source records selected reproducibly by UUID hash | Meets the student's size limit without generating fictional data or choosing facilities subjectively | Locked |
+| D-021 | 2026-12-03 | Prefer a lecturer-approved existing PDB and keep `RHFFPDB` creation optional | Existing `FREEPDB1`, `XEPDB1` or a provided PDB is simpler to demonstrate and avoids unnecessary administration | Locked |
+| D-022 | 2026-12-03 | Use `RHFF_OWNER` for schema objects and restricted `RHFF_APP` for the demonstration connection | Separates ownership from ordinary application access and makes privilege testing clear | Locked |
+| D-023 | 2026-12-03 | Use `RHFF_DATA`, `RHFF_INDEX`, `RHFF_READ_ROLE` and `RHFF_EDITOR_ROLE` with explicit quotas and grants | Meets the administration requirement without broad legacy roles or machine-specific file paths | Locked |
 
 ## Open decisions
 
-- Final PDB, schema and application-user names, subject to Oracle limits and
-  lecturer naming rules
-- Exact Oracle PDB, schema and role names, subject to lecturer naming rules
+- Which installed Oracle PDB service will host the project during the live run
 - Exact editing hours within the lecturer's weekday/public-holiday requirement
 - Whether the optional APEX map is reliable enough to include in the live demo

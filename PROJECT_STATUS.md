@@ -4,7 +4,7 @@ Last updated: 3 December 2026
 
 ## Active milestone
 
-Build Phase 3 — Database analysis and design
+Build Phase 4 — Oracle environment setup
 
 ## Completed Phase 1 controls
 
@@ -55,6 +55,21 @@ Build Phase 3 — Database analysis and design
 - [x] Automated Phase 3 design verification implemented
 - [x] Phase 3 milestone prepared for GitHub publication
 
+## Phase 4 completion checklist
+
+- [x] Existing-PDB installation route documented as the simplest option
+- [x] Optional Oracle Managed Files PDB creation script implemented
+- [x] `RHFF_DATA` and `RHFF_INDEX` creation made rerunnable
+- [x] `RHFF_OWNER` and `RHFF_APP` creation implemented with hidden prompts
+- [x] Read and editor roles created with least-privilege grants
+- [x] Broad `ANY`, `DBA`, legacy role and unlimited-tablespace grants excluded
+- [x] DBA environment verification implemented
+- [x] Owner and application connection checks implemented
+- [x] Destructive cleanup isolated behind exact confirmation phrases
+- [x] Privilege matrix and live execution record template documented
+- [x] Automated static Phase 4 verification implemented
+- [x] Phase 4 milestone prepared for GitHub publication
+
 ## Build phase status
 
 | Build phase | Status | Main result |
@@ -62,7 +77,7 @@ Build Phase 3 — Database analysis and design
 | 1. Project foundation | Complete | Organized, traceable repository |
 | 2. Dataset verification and preparation | Complete | Verified raw dataset and profile |
 | 3. Database analysis and design | Complete | Requirements, ERD and data dictionary |
-| 4. Oracle environment setup | Not started | PDB, users, roles and tablespaces |
+| 4. Oracle environment setup | Complete | Reproducible PDB, users, roles and tablespace scripts |
 | 5. Schema and data loading | Not started | Populated normalized Oracle schema |
 | 6. PL/SQL business logic | Not started | Tested package and analytics |
 | 7. Security, triggers and auditing | Not started | Controlled and auditable operations |
@@ -74,5 +89,5 @@ Build Phase 3 — Database analysis and design
 
 The following are intentionally deferred to later phases:
 
-- Oracle version and local PDB configuration
+- Live Oracle version, chosen PDB service and script execution results
 - APEX workspace and connection details

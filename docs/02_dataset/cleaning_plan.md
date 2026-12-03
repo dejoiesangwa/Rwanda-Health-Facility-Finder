@@ -57,6 +57,6 @@ trimmed values, source row number, derived ADM1/ADM2 fields, location method and
 quality flags. It is a reproducible import candidate, not a replacement for the
 raw evidence.
 
-Build Phase 3 will translate these findings into normalization, data types,
-keys and business rules. Build Phase 5 will still load through a staging area
-and reconcile source, prepared and normalized row counts.
+Build Phase 3 translated these findings into normalization, data types, keys
+and business rules. Build Phase 5 will load through a staging area and
+reconcile source, prepared and normalized row counts.

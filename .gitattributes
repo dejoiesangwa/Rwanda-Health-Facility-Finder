@@ -1,5 +1,6 @@
 # Keep authored text consistent across Windows and GitHub.
 .gitattributes text eol=lf
+.gitignore text eol=lf
 *.md text eol=lf
 *.mmd text eol=lf
 *.py text eol=lf
@@ -9,7 +10,7 @@
 *.sql text eol=lf
 *.gitkeep text eol=lf
 
-# Raw evidence must retain the exact downloaded bytes and published checksums.
+# Checksum-controlled source artifacts keep their exact committed bytes.
 data/raw/rwanda.csv binary
 data/raw/hdx_package_metadata.json binary
 data/raw/reference/*.geojson binary
