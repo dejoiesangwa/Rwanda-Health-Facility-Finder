@@ -9,18 +9,19 @@
 | D-005 | 2026-12-02 | Use Oracle APEX for the interface | Direct Oracle integration and a simpler demo than a separate web stack | Locked |
 | D-006 | 2026-12-02 | Use Python only if it materially helps profile or load data | Keeps PL/SQL central and avoids unnecessary technology | Locked |
 | D-007 | 2026-12-02 | Never infer missing facility facts | Protects data accuracy and makes cleaning rules defensible | Locked |
-| D-008 | 2026-12-02 | Preserve the raw download unchanged and load through staging | Supports reproducibility and auditability | Locked |
+| D-008 | 2026-12-02 | Preserve the raw download unchanged and load through staging | Replaced when the student limited the project to 600 records | Superseded by D-020 |
 | D-009 | 2026-12-02 | Push one verified milestone after every internal build phase | Keeps the submitted repository reviewable and recoverable | Locked |
 | D-010 | 2026-12-02 | Use verified geoBoundaries ADM1 and ADM2 files for location enrichment | The primary CSV has usable coordinates but almost no locality text | Locked |
-| D-011 | 2026-12-02 | Keep all source rows and flag incomplete listings instead of deleting them | Incomplete records are central to the listing-review workflow | Locked |
-| D-012 | 2026-12-02 | Leave the 105 records without coordinates geographically unassigned | Assigning a district without source evidence would invent data | Locked |
-| D-013 | 2026-12-03 | Load ten useful source fields instead of all thirty-five into the application staging contract | Sparse fields do not support the approved use cases; the raw file remains complete | Locked |
+| D-011 | 2026-12-02 | Keep all selected source rows and flag incomplete listings instead of deleting them | Incomplete records are central to the listing-review workflow | Locked |
+| D-012 | 2026-12-02 | Leave records without coordinates geographically unassigned | Assigning a district without source evidence would invent data | Locked |
+| D-013 | 2026-12-03 | Load ten useful source fields instead of all thirty-five into the application staging contract | Sparse fields do not support the approved use cases; the project extract keeps all 35 source columns | Locked |
 | D-014 | 2026-12-03 | Use eight normalized application tables plus one staging table | Meets relational and assessment needs without unnecessary entities | Locked |
-| D-015 | 2026-12-03 | Keep all 1,359 facilities in the normalized load | Incomplete listings are valid review candidates and Oracle handles this volume easily | Locked |
-| D-016 | 2026-12-03 | Limit automatic candidates to missing name, coordinates, type or outside-boundary location | Avoids creating 1,339 automatic address reviews | Locked |
+| D-015 | 2026-12-03 | Keep all 1,359 facilities in the normalized load | Replaced by the student's 600-record limit | Superseded by D-020 |
+| D-016 | 2026-12-03 | Limit automatic candidates to missing name, coordinates, type or outside-boundary location | Avoids creating 589 automatic address reviews in the selected data | Locked |
 | D-017 | 2026-12-03 | Use three review statuses: OPEN, RESOLVED and DISMISSED | Supports the complete demonstration with a simple terminal workflow | Locked |
 | D-018 | 2026-12-03 | Use APEX reports as primary search and keep the map optional | Ensures the examination demo works without external map tiles | Locked |
 | D-019 | 2026-12-03 | Route application changes through PL/SQL packages | Keeps validation, restrictions, transactions and auditing in the assessed technology | Locked |
+| D-020 | 2026-12-03 | Use exactly 600 real source records selected reproducibly by UUID hash | Meets the student's size limit without generating fictional data or choosing facilities subjectively | Locked |
 
 ## Open decisions
 

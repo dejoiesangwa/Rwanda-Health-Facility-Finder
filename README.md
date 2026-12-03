@@ -47,14 +47,15 @@ the Humanitarian Data Exchange:
 
 <https://data.humdata.org/dataset/rwanda-healthsites>
 
-The verified CSV contains 1,359 records and 35 source columns and is identified
-by HDX as Open Database Licence (ODbL) data. Its published MD5 matches the
-downloaded file. The original source is preserved unchanged in `data/raw/`.
+The HDX download contains 1,359 records. To keep the examination project small,
+the repository uses a reproducible subset of exactly **600 real records** and
+all 35 source columns. The selection manifest preserves the published checksum
+and proves how the subset was chosen; no fictional facilities are generated.
 
 Because locality text is missing for almost every facility, the preparation
 process also uses openly licensed simplified Rwanda ADM1 and ADM2 boundaries
-from geoBoundaries. A deterministic spatial join assigns all 1,254 facilities
-with coordinates to one of 5 provinces and 30 districts. The 105 facilities
+from geoBoundaries. A deterministic spatial join assigns all 554 selected
+facilities with coordinates to one of 5 provinces and 30 districts. The 46 facilities
 without coordinates remain unassigned rather than receiving guessed locations.
 
 See [the dataset card](docs/02_dataset/dataset_card.md) and

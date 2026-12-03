@@ -21,20 +21,26 @@ to provide a particular medical service.
 | Resource last modified | 29 September 2026 |
 | Download date | 2 December 2026 |
 | Licence shown by HDX | Open Database Licence (ODbL) |
-| Records | 1,359 |
-| Source columns | 35 |
-| File size | 247,283 bytes |
+| Full download records | 1,359 |
+| Project records | **600 real records** |
+| Source columns retained | 35 |
+| Full download size | 247,283 bytes |
+| Project extract size | 108,544 bytes |
 | Published MD5 | `0bc437991bd1937c545a2e77111111e4` |
-| Verified SHA-256 | `4a056c8b7d34a4e27c54e809bfa566d3f4e2f14aaa66e8fba2a87c91479dfa56` |
+| Full download SHA-256 | `4a056c8b7d34a4e27c54e809bfa566d3f4e2f14aaa66e8fba2a87c91479dfa56` |
+| Project extract SHA-256 | `8266fd1637eec99130e2df0a3880f7f7edca038cb15d17d6a66adac38b8add64` |
 
-The downloaded MD5 matches the checksum published in the HDX API metadata.
-The unmodified file is stored at `data/raw/rwanda.csv`; the matching HDX
-metadata response is stored beside it.
+The full download's MD5 matched the checksum published in the HDX API
+metadata. The repository deliberately uses exactly 600 of those real rows to
+keep the examination project manageable. `python/select_project_records.py`
+ranks source UUIDs by SHA-256, takes 600 and restores source order. The source
+checksum, selected line numbers and extract checksum are preserved in
+`data/raw/selection_manifest.json`. No synthetic facility is created.
 
 ## Geographic reference source
 
-The facility CSV contains coordinates for 1,254 records but useful locality
-text for only eight records. To support the promised location filter without
+The project extract contains coordinates for 554 records but useful locality
+text for only four records. To support the promised location filter without
 inventing place names, the preparation process uses simplified Rwanda ADM1 and
 ADM2 boundaries published by geoBoundaries through HDX.
 
@@ -57,44 +63,32 @@ name, selected operator and accessibility attributes, address fields and
 OpenStreetMap changeset metadata. The complete verified column list and counts
 are in `profile_summary.json` and `column_profile.csv`.
 
-Fields that are completely blank in this download include:
-
-- operational status;
-- beds, doctors and nurses;
-- health amenity type;
-- insurance, water source and electricity;
-- health area and health zone; and
-- URL.
-
-The application must not display invented values for those fields. They may be
-excluded from the first prototype or shown as unknown.
+Fields completely blank in the 600-row extract include operational status,
+beds, doctors, nurses, health amenity type, insurance, water source,
+electricity, health area, health zone and URL. The application must not display
+invented values for those fields.
 
 ## Population and coverage
 
-- All 1,359 rows have a unique UUID and a unique OpenStreetMap type/ID key.
-- 1,254 rows have coordinates and were assigned to one province and district.
+- All 600 rows have a unique UUID and unique OpenStreetMap type/ID key.
+- 554 rows have coordinates and were assigned to one province and district.
 - Those assignments cover all 5 provinces and all 30 districts.
-- 105 rows have no source coordinates and remain without derived location. All
-  105 are OpenStreetMap `way` records; this phase does not manufacture a point
-  from their geometry.
-- 58 rows have no facility name.
-- 1,351 rows have no locality in the primary CSV.
-- 1,339 rows have no street-address component.
+- 46 rows have no source coordinates and remain without a derived location.
+  All 46 are OpenStreetMap `way` records; no artificial point is manufactured.
+- 27 rows have no facility name.
+- 596 rows have no locality in the primary CSV.
+- 589 rows have no street-address component.
 
-The source is a Rwanda-specific extract. Every record with coordinates fell
-inside the downloaded Rwanda ADM1 and ADM2 reference boundaries.
+The source is a Rwanda-specific extract. Every selected record with coordinates
+fell inside the downloaded Rwanda ADM1 and ADM2 reference boundaries.
 
 ## Facility categories
 
-The `amenity` field contains 751 hospitals, 479 pharmacies, 98 clinics, 15
-doctors entries, 3 dentists and 1 drugstore; 12 rows have no `amenity` value.
-The preparation rule considers `amenity`, `healthcare` and
-`health_amenity_type` together, so all rows have at least one available type
-value.
-
-These are source tags, not a clinical or regulatory classification. Build
-Phase 3 will define a small, documented mapping for the database without
-changing the raw source.
+The selected data's `amenity` field contains 330 hospitals, 220 pharmacies, 42
+clinics, 5 doctors entries and 1 dentist; 2 rows have no `amenity` value and are
+resolved from `healthcare` as laboratories. These are source tags, not a
+clinical or regulatory classification. The controlled mapping is documented in
+the Phase 3 source-to-target mapping.
 
 ## Privacy and sensitivity
 
@@ -107,8 +101,8 @@ information.
 
 Both datasets are identified by HDX as ODbL data. The project includes an ODbL
 notice in `data/ODBL_NOTICE.md`, preserves source metadata and publishes the
-method used to create the prepared derivative. The official licence text is at
-<https://opendatacommons.org/licenses/odbl/1-0/>.
+method used to create the project extract and prepared derivative. The official
+licence text is at <https://opendatacommons.org/licenses/odbl/1-0/>.
 
 ## Appropriate use
 

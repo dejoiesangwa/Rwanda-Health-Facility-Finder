@@ -1,7 +1,7 @@
 # Processed data
 
 `rwanda_healthsites_prepared.csv` is a reproducible derivative created by
-`python/profile_dataset.py`. It contains all 1,359 source rows, the original 35
+`python/profile_dataset.py`. It contains all 600 selected real rows, the original 35
 fields with surrounding whitespace removed, source row numbers, derived
 province and district fields, the location method and transparent quality
 flags.

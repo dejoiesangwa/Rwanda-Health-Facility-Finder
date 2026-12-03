@@ -2,13 +2,14 @@
 
 ## Principle
 
-Preserve the raw download and make every derived change reproducible. Cleaning
-may standardize structure, but it must not invent facility facts.
+Preserve the full-download metadata and checksums, keep the 600-row project
+extract reproducible and make every derived change traceable. Cleaning may
+standardize structure, but it must not invent facility facts.
 
 ## Approved transformations
 
 1. Validate that the CSV has the expected 35 columns in the expected order.
-2. Preserve all 1,359 source rows.
+2. Preserve all 600 real rows in the approved deterministic project extract.
 3. Add `source_row_number` so every prepared row can be traced to the raw file.
 4. Remove leading and trailing whitespace from field values. Do not rewrite
    spelling, punctuation or capitalization in stored source values.
@@ -47,7 +48,7 @@ duplicate-identifier or missing-type flags.
 - Do not infer district for a record without coordinates.
 - Do not treat a repeated name or coordinate as proof of a duplicate.
 - Do not remove a row merely because it is incomplete.
-- Do not overwrite the source CSV or boundary files.
+- Do not manually overwrite the project extract or boundary files.
 
 ## Output
 

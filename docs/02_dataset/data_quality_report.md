@@ -2,34 +2,36 @@
 
 ## Verification result
 
-The primary file is a valid CSV with 1,359 data rows and 35 columns. Its MD5
-matches the checksum published by HDX. All rows have a unique UUID, a unique
-OpenStreetMap type/ID key, changeset metadata and a numeric completeness value.
-No exact duplicate source rows were found.
+The project file is a valid CSV with exactly 600 real data rows and 35 columns.
+It is a deterministic subset of the verified 1,359-row HDX download; its
+selection evidence is stored in `data/raw/selection_manifest.json`. All 600
+rows have a unique UUID, unique OpenStreetMap type/ID key, changeset metadata
+and numeric completeness value. No exact duplicate source rows were found.
 
 ## Main findings
 
 | Finding | Records | Percent |
 |---|---:|---:|
-| Missing coordinates | 105 | 7.73% |
-| Missing facility name | 58 | 4.27% |
-| Missing locality in the primary CSV | 1,351 | 99.41% |
-| Missing street address | 1,339 | 98.53% |
-| Coordinates assigned to province and district | 1,254 | 92.27% |
+| Missing coordinates | 46 | 7.67% |
+| Missing facility name | 27 | 4.50% |
+| Missing locality in the primary CSV | 596 | 99.33% |
+| Missing street address | 589 | 98.17% |
+| Coordinates assigned to province and district | 554 | 92.33% |
 | Coordinates outside downloaded Rwanda boundaries | 0 | 0.00% |
 
-Only eight records contain `addr_city`. Therefore the application cannot rely
-on the primary locality text for a useful district filter. The deterministic
-spatial join solves this for the 1,254 records with coordinates and leaves 105
-records honestly unassigned. All 105 missing-coordinate rows are OpenStreetMap
-`way` records. The preparation process does not generate artificial centroids.
+Only four selected records contain `addr_city`. Therefore the application
+cannot rely on source locality text for a useful district filter. The
+deterministic spatial join assigns all 554 coordinate records and leaves 46
+records honestly unassigned. All 46 missing-coordinate rows are OpenStreetMap
+`way` records, and the preparation process does not generate artificial
+centroids.
 
 ## Coordinate profile
 
-- Parsed longitude values: 1,254
-- Longitude range: 28.8743709426794 to 30.8255862196338
-- Parsed latitude values: 1,254
-- Latitude range: -2.78035326410404 to -1.12541764485158
+- Parsed longitude values: 554
+- Longitude range: 28.8930438951123 to 30.8255862196338
+- Parsed latitude values: 554
+- Latitude range: -2.74099947433311 to -1.20436067205361
 - Numeric parse failures: 0
 
 Every parsed coordinate matched one ADM1 and one ADM2 reference polygon. The
@@ -42,20 +44,20 @@ result includes all five provinces and all thirty districts.
 | UUID | 0 | 0 | 0 |
 | OpenStreetMap type and ID | 0 | 0 | 0 |
 | Exact source row | 0 | 0 | 0 |
-| Exact coordinate pair | 5 | 23 | 18 |
-| Normalized facility name | 69 | 146 | 77 |
+| Exact coordinate pair | 2 | 6 | 4 |
+| Normalized facility name | 12 | 26 | 14 |
 
 Repeated coordinates or names are not automatically duplicates. Several
 facilities may share a site or name, and a mapped polygon may use a related
-coordinate. The preparation process retains every row. Build Phase 3 will
-define database uniqueness using the verified UUID and OpenStreetMap key.
+coordinate. The preparation process retains every selected row. Database
+uniqueness uses the verified UUID and OpenStreetMap key.
 
 ## Timestamp profile
 
-All 1,359 changeset timestamps parsed successfully. They range from 12 August
-2011 to 26 September 2026. A recent changeset timestamp means that a mapping
-record changed; it does not prove that every facility attribute was verified on
-that date.
+All 600 selected changeset timestamps parsed successfully. They range from 12
+August 2011 to 26 September 2026. A recent changeset timestamp means that a
+mapping record changed; it does not prove every facility attribute was verified
+on that date.
 
 ## Sparse fields
 
@@ -67,8 +69,8 @@ capacity claims.
 
 ## Decision
 
-The data is acceptable for the project because it exceeds 500 real records,
-contains stable unique identifiers and provides useful type and coordinate
-data. The project must present itself as a directory and listing-quality
-prototype. Missing names, coordinates and addresses become review conditions,
-not values to be guessed or silently discarded.
+The 600 selected records satisfy the lecturer's minimum of 500 real records,
+contain stable unique identifiers and provide useful type and coordinate data.
+The project remains a directory and listing-quality prototype. Missing names,
+coordinates and addresses become review conditions, not values to be guessed
+or silently discarded.

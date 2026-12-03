@@ -21,7 +21,8 @@ Build Phase 3 — Database analysis and design
 
 ## Phase 2 completion checklist
 
-- [x] Official Rwanda Healthsites CSV downloaded without modifying it
+- [x] Official Rwanda Healthsites download verified and its checksum preserved
+- [x] Deterministic 600-record real-data project extract created
 - [x] HDX metadata response preserved
 - [x] Published primary-source MD5 independently verified
 - [x] ODbL source and attribution notice recorded
@@ -29,7 +30,7 @@ Build Phase 3 — Database analysis and design
 - [x] Missing values, duplicates, categories and numeric ranges profiled
 - [x] Geographic limitation identified and documented
 - [x] Rwanda ADM1 and ADM2 boundary references downloaded and verified
-- [x] 1,254 coordinate records assigned to 5 provinces and 30 districts
+- [x] 554 coordinate records assigned to 5 provinces and 30 districts
 - [x] Records without coordinates left unassigned
 - [x] Deterministic preparation utility implemented
 - [x] Prepared CSV and machine-readable profile generated
@@ -43,8 +44,8 @@ Build Phase 3 — Database analysis and design
 - [x] Functional and non-functional requirements documented
 - [x] Thirty enforceable business rules defined
 - [x] Reduced application-column decision incorporated
-- [x] Facility-type mapping reconciled to all 1,359 source rows
-- [x] Missing-location behavior defined for 105 records
+- [x] Facility-type mapping reconciled to all 600 selected source rows
+- [x] Missing-location behavior defined for 46 records
 - [x] Listing-review lifecycle and correction workflow defined
 - [x] UNF through 3NF analysis completed
 - [x] Eight-table core ERD created

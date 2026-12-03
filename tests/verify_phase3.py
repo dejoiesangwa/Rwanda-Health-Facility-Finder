@@ -38,16 +38,16 @@ EXPECTED_ENTITIES = {
 
 EXPECTED_TYPE_COUNTS = Counter(
     {
-        "HOSPITAL": 752,
-        "PHARMACY": 481,
-        "CLINIC": 98,
-        "DOCTOR": 15,
-        "DENTIST": 3,
-        "LABORATORY": 7,
-        "ALTERNATIVE_CARE": 2,
-        "PHYSIOTHERAPY": 1,
+        "HOSPITAL": 330,
+        "PHARMACY": 220,
+        "CLINIC": 42,
+        "DOCTOR": 5,
+        "DENTIST": 1,
+        "LABORATORY": 2,
     }
 )
+
+EXPECTED_EMPTY_TYPE_CODES = {"ALTERNATIVE_CARE", "PHYSIOTHERAPY"}
 
 
 def require(condition: bool, message: str) -> None:
@@ -108,7 +108,7 @@ def main() -> int:
     raw_path = REPOSITORY_ROOT / "data/raw/rwanda.csv"
     with raw_path.open("r", encoding="utf-8-sig", newline="") as source:
         source_rows = list(csv.DictReader(source))
-    require(len(source_rows) == 1359, "Unexpected source row count")
+    require(len(source_rows) == 600, "Unexpected source row count")
     actual_type_counts = Counter(map_facility_type(row) for row in source_rows)
     require(actual_type_counts == EXPECTED_TYPE_COUNTS, "Type mapping does not match source")
     require(actual_type_counts["OTHER"] == 0, "Current source contains an unmapped type")
@@ -118,13 +118,16 @@ def main() -> int:
         prepared_rows = list(csv.DictReader(source))
     assigned = sum(bool(row["district_name"]) for row in prepared_rows)
     unassigned = sum(not row["district_name"] for row in prepared_rows)
-    require(assigned == 1254, "Unexpected district-assigned count")
-    require(unassigned == 105, "Unexpected unassigned-district count")
+    require(assigned == 554, "Unexpected district-assigned count")
+    require(unassigned == 46, "Unexpected unassigned-district count")
 
     mapping = (DESIGN_DIR / "source_to_target_mapping.md").read_text(encoding="utf-8")
     for type_code, count in EXPECTED_TYPE_COUNTS.items():
         require(f"`{type_code}`" in mapping, f"Missing type mapping: {type_code}")
         require(f"| {count} |" in mapping, f"Missing type count: {type_code}")
+    for type_code in EXPECTED_EMPTY_TYPE_CODES:
+        require(f"`{type_code}`" in mapping, f"Missing empty type mapping: {type_code}")
+    require(mapping.count("| 0 |") >= 2, "Missing zero-count type evidence")
 
     print(
         "Phase 3 verification passed: design files, ERD, type mapping and location counts match."

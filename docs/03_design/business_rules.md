@@ -4,7 +4,7 @@
 
 | ID | Rule |
 |---|---|
-| BR-01 | Raw downloads are immutable evidence and are never updated by Oracle or APEX. |
+| BR-01 | Source metadata, checksums and the deterministic raw project extract are immutable evidence and are never updated by Oracle or APEX. |
 | BR-02 | `source_uuid` uniquely identifies a source facility record. |
 | BR-03 | The pair `osm_type` and `osm_id` must also be unique. |
 | BR-04 | A load must reconcile source, staged, accepted and rejected counts. |
@@ -36,7 +36,7 @@
 | BR-20 | The only permitted transitions are `OPEN` to `RESOLVED` and `OPEN` to `DISMISSED`. |
 | BR-21 | A closed review requires `resolution_note`, `closed_by` and `closed_at`. |
 | BR-22 | A closed review cannot be reopened or edited through the ordinary application workflow. |
-| BR-23 | Missing street address is available as a manual reason but is not automatically opened for 1,339 records. |
+| BR-23 | Missing street address is available as a manual reason but is not automatically opened for 589 records. |
 | BR-24 | A verified correction must reference an open review and pass field-specific validation before the facility changes. |
 
 ## Security and audit

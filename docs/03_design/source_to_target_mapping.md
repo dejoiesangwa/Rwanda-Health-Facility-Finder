@@ -29,28 +29,28 @@ into application tables.
 
 ## Facility-type mapping
 
-`amenity` has priority because it is populated for 1,347 rows. `healthcare` is
+`amenity` has priority because it is populated for 598 selected rows. `healthcare` is
 used as the fallback when `amenity` is blank. The mapping covers every current
 record.
 
 | Priority rule | Controlled type | Current records |
 |---|---|---:|
-| `amenity = hospital`, or blank amenity with `healthcare = hospital` | `HOSPITAL` | 752 |
-| `amenity in (pharmacy, drugstore)`, or blank amenity with `healthcare = pharmacy` | `PHARMACY` | 481 |
-| `amenity = clinic`, or blank amenity with `healthcare in (clinic, centre)` | `CLINIC` | 98 |
-| `amenity = doctors`, or blank amenity with `healthcare = doctor` | `DOCTOR` | 15 |
-| `amenity = dentist`, or blank amenity with `healthcare = dentist` | `DENTIST` | 3 |
-| Blank amenity with `healthcare = laboratory` | `LABORATORY` | 7 |
-| Blank amenity with `healthcare = alternative` | `ALTERNATIVE_CARE` | 2 |
-| Blank amenity with `healthcare = physiotherapist` | `PHYSIOTHERAPY` | 1 |
+| `amenity = hospital`, or blank amenity with `healthcare = hospital` | `HOSPITAL` | 330 |
+| `amenity in (pharmacy, drugstore)`, or blank amenity with `healthcare = pharmacy` | `PHARMACY` | 220 |
+| `amenity = clinic`, or blank amenity with `healthcare in (clinic, centre)` | `CLINIC` | 42 |
+| `amenity = doctors`, or blank amenity with `healthcare = doctor` | `DOCTOR` | 5 |
+| `amenity = dentist`, or blank amenity with `healthcare = dentist` | `DENTIST` | 1 |
+| Blank amenity with `healthcare = laboratory` | `LABORATORY` | 2 |
+| Blank amenity with `healthcare = alternative` | `ALTERNATIVE_CARE` | 0 |
+| Blank amenity with `healthcare = physiotherapist` | `PHYSIOTHERAPY` | 0 |
 | Any future unmapped or missing combination | `OTHER` and review candidate | 0 current |
 
-The current counts total 1,359. Source values remain available in staging for
+The current counts total 600. Source values remain available in staging for
 reconciliation but are not repeated in the final facility row.
 
 ## Source columns intentionally excluded from application tables
 
-These fields remain in the untouched raw file but are not needed by the
+These fields remain in the immutable 600-row project extract but are not needed by the
 approved prototype:
 
 - `operator`, `source`, `speciality`, `operator_type`;
@@ -64,7 +64,7 @@ approved prototype:
 
 Many are entirely blank or too sparse to support a reliable application
 feature. Excluding them keeps the database understandable without deleting the
-original evidence.
+selected source evidence.
 
 ## Load reconciliation
 
@@ -76,6 +76,6 @@ staged rows = accepted facility rows + rejected rows
 accepted source UUID count = accepted facility row count
 ```
 
-The current prepared source contains 1,359 rows. The target is to load all
-1,359 because each row has a valid UUID, OpenStreetMap key and resolvable type.
+The current prepared source contains 600 rows. The target is to load all 600
+because each row has a valid UUID, OpenStreetMap key and resolvable type.
 Missing name, coordinates or district remain nullable review conditions.

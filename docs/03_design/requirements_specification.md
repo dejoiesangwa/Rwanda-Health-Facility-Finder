@@ -51,7 +51,7 @@ a particular service.
 
 | ID | Requirement |
 |---|---|
-| FR-01 | Preserve the original downloaded files and verified checksums outside application tables. |
+| FR-01 | Preserve the original download metadata and checksum, the deterministic 600-row extract and its selection evidence outside application tables. |
 | FR-02 | Import only the selected prepared fields through a staging table. |
 | FR-03 | Load each source UUID once and enforce a unique OpenStreetMap type/ID pair. |
 | FR-04 | Resolve every current source row to one controlled facility type. |
@@ -64,7 +64,7 @@ a particular service.
 | FR-11 | Require a resolution note, closing user and closing timestamp for closed reviews. |
 | FR-12 | Apply verified corrections only through the PL/SQL package and retain old/new values in the audit log. |
 | FR-13 | Apply automatic review candidates only to missing name, missing coordinates, missing type or coordinates outside reference boundaries. |
-| FR-14 | Do not automatically create reviews for missing street address because 1,339 source rows lack one. |
+| FR-14 | Do not automatically create reviews for missing street address because 589 selected source rows lack one. |
 | FR-15 | Calculate dashboard values from database views rather than stored summary numbers. |
 | FR-16 | Enforce configured weekday and public-holiday editing restrictions. |
 | FR-17 | Record both allowed and denied modification attempts with the Oracle session user. |
@@ -78,7 +78,7 @@ a particular service.
 | NFR-02 | Installation, loading and tests must be reproducible from ordered repository scripts. |
 | NFR-03 | No database password, wallet or private credential may be committed. |
 | NFR-04 | Source, staged, accepted and rejected row counts must reconcile. |
-| NFR-05 | Search and dashboard queries must use documented indexes and complete promptly for 1,359 source records on the examination environment. |
+| NFR-05 | Search and dashboard queries must use documented indexes and complete promptly for 600 source records on the examination environment. |
 | NFR-06 | Missing data must remain distinguishable from a real zero or a verified value. |
 | NFR-07 | The interface must remain usable without the optional map; report filters are the primary search method. |
 | NFR-08 | Database errors shown in APEX must be understandable without exposing internal SQL or credentials. |

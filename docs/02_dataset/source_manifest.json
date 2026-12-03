@@ -11,16 +11,25 @@
     "resource_name": "rwanda-healthsites-csv",
     "resource_last_modified": "2026-09-29T17:07:15.415771",
     "download_url": "https://data.humdata.org/dataset/67ca8390-678a-4eb0-8c06-a12d86df1033/resource/752482cc-e7a0-4898-8653-113d0373fba6/download/rwanda.csv",
-    "local_file": "data/raw/rwanda.csv",
     "metadata_file": "data/raw/hdx_package_metadata.json",
     "license_id": "ODbL",
     "license_title": "Open Database Licence",
-    "file_size_bytes": 247283,
+    "published_file_size_bytes": 247283,
     "published_md5": "0bc437991bd1937c545a2e77111111e4",
-    "verified_md5": "0bc437991bd1937c545a2e77111111e4",
-    "verified_sha256": "4a056c8b7d34a4e27c54e809bfa566d3f4e2f14aaa66e8fba2a87c91479dfa56",
-    "record_count": 1359,
-    "column_count": 35
+    "published_sha256": "4a056c8b7d34a4e27c54e809bfa566d3f4e2f14aaa66e8fba2a87c91479dfa56",
+    "published_record_count": 1359,
+    "published_column_count": 35,
+    "project_extract": {
+      "local_file": "data/raw/rwanda.csv",
+      "selection_script": "python/select_project_records.py",
+      "selection_manifest": "data/raw/selection_manifest.json",
+      "selection_method": "Lowest SHA-256 rank of source UUID; selected rows restored to source order",
+      "record_count": 600,
+      "column_count": 35,
+      "file_size_bytes": 108544,
+      "verified_md5": "49ecce3ba6efdc5c29095ad524186169",
+      "verified_sha256": "8266fd1637eec99130e2df0a3880f7f7edca038cb15d17d6a66adac38b8add64"
+    }
   },
   "reference_dataset": {
     "title": "Rwanda - Subnational Administrative Boundaries",

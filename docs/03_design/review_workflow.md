@@ -12,7 +12,7 @@ has one of these conditions:
 
 A candidate is not automatically a confirmed error. An editor still opens the
 review and supplies a note. Missing street address remains a manual reason
-because automatically opening 1,339 address reviews would make the prototype
+because automatically opening 589 address reviews would make the prototype
 unmanageable.
 
 ## Review lifecycle

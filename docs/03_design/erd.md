@@ -90,7 +90,7 @@ erDiagram
 - One province contains one or more districts; every district belongs to one
   province.
 - A district can locate zero or many facilities; a facility can have zero or
-  one district because 105 current records have no source coordinates.
+  one district because 46 current records have no source coordinates.
 - Every facility has exactly one facility type; a type can classify zero or
   many facilities.
 - A facility can receive zero or many reviews; every review belongs to one
