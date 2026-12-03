@@ -1,10 +1,10 @@
 # Project status
 
-Last updated: 2 December 2026
+Last updated: 3 December 2026
 
 ## Active milestone
 
-Build Phase 2 — Dataset verification and preparation
+Build Phase 3 — Database analysis and design
 
 ## Completed Phase 1 controls
 
@@ -37,13 +37,30 @@ Build Phase 2 — Dataset verification and preparation
 - [x] Unit and end-to-end Phase 2 verification implemented
 - [x] Phase 2 milestone prepared for GitHub publication
 
+## Phase 3 completion checklist
+
+- [x] Actors, use cases and system boundary documented
+- [x] Functional and non-functional requirements documented
+- [x] Thirty enforceable business rules defined
+- [x] Reduced application-column decision incorporated
+- [x] Facility-type mapping reconciled to all 1,359 source rows
+- [x] Missing-location behavior defined for 105 records
+- [x] Listing-review lifecycle and correction workflow defined
+- [x] UNF through 3NF analysis completed
+- [x] Eight-table core ERD created
+- [x] Oracle data dictionary and referential actions specified
+- [x] Reduced staging contract and source-to-target mapping specified
+- [x] APEX dashboard pages, views and live demonstration specified
+- [x] Automated Phase 3 design verification implemented
+- [x] Phase 3 milestone prepared for GitHub publication
+
 ## Build phase status
 
 | Build phase | Status | Main result |
 |---|---|---|
 | 1. Project foundation | Complete | Organized, traceable repository |
 | 2. Dataset verification and preparation | Complete | Verified raw dataset and profile |
-| 3. Database analysis and design | Not started | Requirements, ERD and data dictionary |
+| 3. Database analysis and design | Complete | Requirements, ERD and data dictionary |
 | 4. Oracle environment setup | Not started | PDB, users, roles and tablespaces |
 | 5. Schema and data loading | Not started | Populated normalized Oracle schema |
 | 6. PL/SQL business logic | Not started | Tested package and analytics |
@@ -56,7 +73,5 @@ Build Phase 2 — Dataset verification and preparation
 
 The following are intentionally deferred to later phases:
 
-- Final normalized facility-type mapping
-- Final database entity, key and data-type decisions
 - Oracle version and local PDB configuration
 - APEX workspace and connection details

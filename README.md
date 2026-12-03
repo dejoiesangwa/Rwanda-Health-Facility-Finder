@@ -15,13 +15,13 @@ review workflow.
 
 ## Current status
 
-**Build Phase 2 — Dataset verification and preparation**
+**Build Phase 3 — Database analysis and design**
 
-The repository foundation and dataset milestone are complete. The official raw
-files, metadata and checksums are preserved; a reproducible Python utility
-profiles the source and creates the prepared import candidate. Database design
-begins in Build Phase 3. No Oracle schema or application implementation is
-claimed at this stage.
+The foundation, dataset and database-design milestones are complete. The
+approved design uses eight normalized application tables, a reduced import
+contract, controlled review workflow and a small Oracle APEX dashboard. Oracle
+environment setup begins in Build Phase 4. No Oracle schema or application
+implementation is claimed at this stage.
 
 See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the milestone checklist.
 
@@ -60,6 +60,10 @@ without coordinates remain unassigned rather than receiving guessed locations.
 See [the dataset card](docs/02_dataset/dataset_card.md) and
 [data-quality report](docs/02_dataset/data_quality_report.md) for evidence and
 limitations.
+
+The approved requirements, ERD, normalization analysis, data dictionary,
+source mapping and dashboard contract are under
+[`docs/03_design/`](docs/03_design/README.md).
 
 ## Technology
 

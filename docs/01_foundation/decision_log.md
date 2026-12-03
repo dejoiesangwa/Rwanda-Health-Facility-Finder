@@ -14,12 +14,18 @@
 | D-010 | 2026-12-02 | Use verified geoBoundaries ADM1 and ADM2 files for location enrichment | The primary CSV has usable coordinates but almost no locality text | Locked |
 | D-011 | 2026-12-02 | Keep all source rows and flag incomplete listings instead of deleting them | Incomplete records are central to the listing-review workflow | Locked |
 | D-012 | 2026-12-02 | Leave the 105 records without coordinates geographically unassigned | Assigning a district without source evidence would invent data | Locked |
+| D-013 | 2026-12-03 | Load ten useful source fields instead of all thirty-five into the application staging contract | Sparse fields do not support the approved use cases; the raw file remains complete | Locked |
+| D-014 | 2026-12-03 | Use eight normalized application tables plus one staging table | Meets relational and assessment needs without unnecessary entities | Locked |
+| D-015 | 2026-12-03 | Keep all 1,359 facilities in the normalized load | Incomplete listings are valid review candidates and Oracle handles this volume easily | Locked |
+| D-016 | 2026-12-03 | Limit automatic candidates to missing name, coordinates, type or outside-boundary location | Avoids creating 1,339 automatic address reviews | Locked |
+| D-017 | 2026-12-03 | Use three review statuses: OPEN, RESOLVED and DISMISSED | Supports the complete demonstration with a simple terminal workflow | Locked |
+| D-018 | 2026-12-03 | Use APEX reports as primary search and keep the map optional | Ensures the examination demo works without external map tiles | Locked |
+| D-019 | 2026-12-03 | Route application changes through PL/SQL packages | Keeps validation, restrictions, transactions and auditing in the assessed technology | Locked |
 
 ## Open decisions
 
 - Final PDB, schema and application-user names, subject to Oracle limits and
   lecturer naming rules
-- Exact normalized locality relationships, using the verified province and district enrichment
-- Coordinate validation boundaries and duplicate rules
-- Whether the APEX map is reliable enough to include in the final demo
-- Exact status values and permitted review-state transitions
+- Exact Oracle PDB, schema and role names, subject to lecturer naming rules
+- Exact editing hours within the lecturer's weekday/public-holiday requirement
+- Whether the optional APEX map is reliable enough to include in the live demo

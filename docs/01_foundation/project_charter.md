@@ -87,6 +87,21 @@ Healthsites or Rwanda health-authority job roles.
 - Source limitations must be presented honestly.
 - Lecturer instructions and later revisions override this internal plan.
 
+## Locked reduced design
+
+- Preserve all 35 source columns in the raw evidence, but import only the ten
+  source fields needed by the application.
+- Keep all 1,359 facility records; missing information remains nullable and
+  becomes review evidence.
+- Use separate province and district tables and store only the district key in
+  a facility.
+- Use controlled facility-type and review-reason lookups.
+- Limit automatic review candidates to missing name, coordinates, type or
+  outside-boundary location.
+- Use a small APEX overview, directory, optional map, facility-details page and
+  review queue.
+- Route all application modifications through PL/SQL package procedures.
+
 ## Key risks and controls
 
 | Risk | Control |
