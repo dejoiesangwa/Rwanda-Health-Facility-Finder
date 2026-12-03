@@ -12,3 +12,14 @@ facility information.
 
 Oracle SQL and PL/SQL will remain responsible for the assessed database logic.
 This utility is limited to reproducible source preparation.
+
+`load_oracle.py` is the Phase 5 transport utility. It validates the prepared
+CSV contract and inserts exactly 600 rows into `STG_FACILITY_IMPORT` using a
+hidden password prompt. It does not normalize, classify or update application
+tables; those decisions remain in Oracle SQL.
+
+Install its single optional dependency with:
+
+```text
+python -m pip install -r python/requirements-oracle.txt
+```

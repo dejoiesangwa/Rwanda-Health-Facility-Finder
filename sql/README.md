@@ -11,6 +11,8 @@ Scripts are organized in execution order:
 7. `06_views/` — reporting and APEX-facing views
 8. `07_tests/` — executable database verification
 
-Build Phase 4 completes `00_environment/` with an existing-PDB installer,
-optional dedicated-PDB creation, least-privilege users and roles, verification
-and guarded cleanup. Schema DDL begins in Build Phase 5.
+Build Phase 5 completes the normalized schema, staging contract, validated
+600-row loading pipeline, base views, database tests and guarded schema cleanup.
+`install_phase5_structure.sql` creates the structure; after the Python staging
+transport, `run_phase5_load.sql` performs all Oracle-side transformation and
+reconciliation. Build Phase 6 adds the assessed PL/SQL business package.

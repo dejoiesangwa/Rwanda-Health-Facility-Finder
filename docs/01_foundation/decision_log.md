@@ -25,6 +25,9 @@
 | D-021 | 2026-12-03 | Prefer a lecturer-approved existing PDB and keep `RHFFPDB` creation optional | Existing `FREEPDB1`, `XEPDB1` or a provided PDB is simpler to demonstrate and avoids unnecessary administration | Locked |
 | D-022 | 2026-12-03 | Use `RHFF_OWNER` for schema objects and restricted `RHFF_APP` for the demonstration connection | Separates ownership from ordinary application access and makes privilege testing clear | Locked |
 | D-023 | 2026-12-03 | Use `RHFF_DATA`, `RHFF_INDEX`, `RHFF_READ_ROLE` and `RHFF_EDITOR_ROLE` with explicit quotas and grants | Meets the administration requirement without broad legacy roles or machine-specific file paths | Locked |
+| D-024 | 2026-12-03 | Limit Python to inserting prepared CSV values into `STG_FACILITY_IMPORT` | Keeps Oracle SQL responsible for validation, classification, normalization and reconciliation | Locked |
+| D-025 | 2026-12-03 | Implement all surrogate keys with explicit sequences and all integrity rules with named constraints | Makes the Oracle design visible, testable and easy to explain in the examination | Locked |
+| D-026 | 2026-12-03 | Make the load fail unless all expected 600 rows, 5 provinces, 30 districts and review counts reconcile | Prevents a partial or silently changed dataset from appearing successful | Locked |
 
 ## Open decisions
 

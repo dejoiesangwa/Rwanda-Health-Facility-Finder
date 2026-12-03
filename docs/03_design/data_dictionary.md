@@ -1,7 +1,7 @@
 # Data dictionary
 
-The types below are the approved Phase 3 design. Build Phase 5 will create the
-objects with explicitly named constraints and sequences.
+The types below are the approved Phase 3 design implemented in Build Phase 5
+with explicitly named constraints and sequences.
 
 ## PROVINCE
 
@@ -161,7 +161,11 @@ loaded as text and converted during validation.
 | `province_code` | `VARCHAR2(20)` | Yes | Derived ADM1 |
 | `district_name` | `VARCHAR2(100)` | Yes | Derived ADM2 |
 | `district_boundary_id` | `VARCHAR2(60)` | Yes | Derived ADM2 |
+| `location_method` | `VARCHAR2(40)` | Yes | Prepared spatial-join evidence |
 | `quality_flags` | `VARCHAR2(500)` | Yes | Prepared flags |
+| `load_status` | `VARCHAR2(10)` | No | Oracle load state: `PENDING`, `VALID`, `REJECTED` or `LOADED` |
+| `validation_message` | `VARCHAR2(1000)` | Yes | Semicolon-delimited validation failures |
+| `processed_at` | `TIMESTAMP WITH TIME ZONE` | Yes | Most recent validation/load processing time |
 
-This table uses only fields needed for the prototype. The unchanged raw files
-remain the complete source evidence.
+This table uses only fields needed for the prototype. The immutable 600-row
+project extract and its selection manifest remain the complete source evidence.

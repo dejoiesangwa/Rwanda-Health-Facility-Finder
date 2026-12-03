@@ -15,13 +15,14 @@ review workflow.
 
 ## Current status
 
-**Build Phase 4 — Oracle environment setup**
+**Build Phase 5 — Schema and data loading**
 
 The foundation, 600-record dataset, database design and reproducible Oracle
-environment scripts are complete. Phase 4 provides optional PDB creation,
-tablespaces, project users, least-privilege roles, connection checks and guarded
-cleanup. Static verification is complete; live Oracle execution is recorded
-separately and is not claimed until the scripts run on the student's database.
+environment scripts are complete. Phase 5 adds the eight normalized tables,
+staging contract, Python-to-Oracle transport, Oracle validation and loading,
+automatic review candidates, reporting views and exact reconciliation tests.
+Static verification is complete; live Oracle execution is recorded separately
+and is not claimed until the scripts run on the student's database.
 
 See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the milestone checklist.
 
@@ -85,8 +86,8 @@ source mapping and dashboard contract are under
 - Public holidays and editing restrictions
 - Audit records for allowed and denied operations
 
-The approved table and column design is fixed in `docs/03_design/`; physical
-schema creation begins in Build Phase 5.
+The approved design is in `docs/03_design/`; the implemented schema and load
+runbook are in `docs/05_schema_load/` and `sql/`.
 
 ## Repository map
 
@@ -96,6 +97,7 @@ docs/01_foundation/       Scope, decisions, roadmap and traceability
 docs/02_dataset/          Dataset card and profiling outputs
 docs/03_design/           ERD, normalization and data dictionary
 docs/04_environment/      Oracle setup design and execution record
+docs/05_schema_load/      Schema/load runbook and execution record
 docs/04_testing/          Test plans, results and performance evidence
 docs/05_presentation/     Final presentation and demonstration materials
 sql/00_environment/       PDB, users, roles and tablespaces

@@ -3,5 +3,7 @@
 This directory contains cross-component repository tests and reproducible test
 controls. `verify_phase2.py` and `verify_phase3.py` reconcile the real dataset
 and approved design. `verify_phase4.py` statically checks the Oracle environment
-scripts, secret controls and guarded cleanup. Executable Oracle-specific tests
-belong in `sql/07_tests/`.
+scripts, secret controls and guarded cleanup. `test_oracle_loader.py` and
+`verify_phase5.py` check the staging transport, schema, load order, view grants
+and expected 600-row reconciliation. Executable Oracle-specific tests belong in
+`sql/07_tests/`.

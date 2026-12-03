@@ -4,7 +4,7 @@ Last updated: 3 December 2026
 
 ## Active milestone
 
-Build Phase 4 — Oracle environment setup
+Build Phase 5 — Schema and data loading
 
 ## Completed Phase 1 controls
 
@@ -70,6 +70,24 @@ Build Phase 4 — Oracle environment setup
 - [x] Automated static Phase 4 verification implemented
 - [x] Phase 4 milestone prepared for GitHub publication
 
+## Phase 5 completion checklist
+
+- [x] Eight normalized application tables created with named constraints
+- [x] Nine explicit application and staging sequences created
+- [x] Search, foreign-key, audit and conditional open-review indexes created
+- [x] Text-first 600-row staging contract implemented
+- [x] Python loader limited to authenticated CSV transport into staging
+- [x] Oracle staging validation and safe conversions implemented
+- [x] Province, district, facility type, facility and review loads implemented
+- [x] Four reporting and application-facing views created
+- [x] Read-only view grants assigned to the project read role
+- [x] Exact 600-row, location, category and review reconciliation implemented
+- [x] Constraint, referential-action, access and count tests implemented
+- [x] Guarded Phase 5 cleanup preserves the Phase 4 environment
+- [x] Static verification and Python loader unit tests implemented
+- [x] Live Oracle execution record clearly marked pending
+- [x] Phase 5 milestone prepared for GitHub publication
+
 ## Build phase status
 
 | Build phase | Status | Main result |
@@ -78,7 +96,7 @@ Build Phase 4 — Oracle environment setup
 | 2. Dataset verification and preparation | Complete | Verified raw dataset and profile |
 | 3. Database analysis and design | Complete | Requirements, ERD and data dictionary |
 | 4. Oracle environment setup | Complete | Reproducible PDB, users, roles and tablespace scripts |
-| 5. Schema and data loading | Not started | Populated normalized Oracle schema |
+| 5. Schema and data loading | Complete | Normalized schema and reproducible 600-row load |
 | 6. PL/SQL business logic | Not started | Tested package and analytics |
 | 7. Security, triggers and auditing | Not started | Controlled and auditable operations |
 | 8. Oracle APEX interface | Not started | Search and review user interface |
@@ -90,4 +108,5 @@ Build Phase 4 — Oracle environment setup
 The following are intentionally deferred to later phases:
 
 - Live Oracle version, chosen PDB service and script execution results
+- Live Phase 5 schema/load reconciliation and database-test output
 - APEX workspace and connection details

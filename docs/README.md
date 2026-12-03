@@ -8,5 +8,6 @@ lecturer requirement.
 - `02_dataset/` — source evidence, dataset card, profile and cleaning report
 - `03_design/` — requirements, workflows, ERD, normalization and dictionary
 - `04_environment/` — Oracle PDB, users, roles, storage and execution evidence
+- `05_schema_load/` — schema/load runbook, expected counts and execution record
 - `04_testing/` — test plans, results, security and performance evidence
 - `05_presentation/` — user guide, slides and live-demo materials

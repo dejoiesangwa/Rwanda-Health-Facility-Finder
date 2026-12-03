@@ -24,8 +24,12 @@ into application tables.
 | `province_code` | `province_code` | `PROVINCE.province_code` | Insert distinct verified values |
 | `district_name` | `district_name` | `DISTRICT.district_name` | Insert distinct verified values when present |
 | `district_boundary_id` | `district_boundary_id` | `DISTRICT.boundary_id` | Unique boundary reference |
-| `location_method` | Not loaded | Validation evidence | Accept district only when value is `COORDINATE_SPATIAL_JOIN` |
+| `location_method` | `location_method` | Validation evidence | Accept district only when value is `COORDINATE_SPATIAL_JOIN` |
 | `quality_flags` | `quality_flags` | Review-candidate query | Split only for candidate reporting; do not store as facility text |
+
+Oracle also maintains three technical staging fields: `load_status`,
+`validation_message` and `processed_at`. Python never assigns final validation
+results; the Oracle validation and load scripts own those values.
 
 ## Facility-type mapping
 
