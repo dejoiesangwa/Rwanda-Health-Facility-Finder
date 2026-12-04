@@ -6,8 +6,8 @@
 |---|---|---|---|---|
 | `RHFF_OWNER` | Own tables, views, sequences, packages and triggers | 500 MB on `RHFF_DATA`; 250 MB on `RHFF_INDEX` | `CREATE SESSION`, `CREATE TABLE`, `CREATE VIEW`, `CREATE SEQUENCE`, `CREATE PROCEDURE`, `CREATE TRIGGER` | None |
 | `RHFF_APP` | Restricted terminal/APEX demonstration identity | Zero quota on both project tablespaces | `CREATE SESSION` | `RHFF_EDITOR_ROLE` |
-| `RHFF_READ_ROLE` | Receives approved view access in later phases | None | None | None |
-| `RHFF_EDITOR_ROLE` | Receives approved PL/SQL package execution in later phases | None | None | `RHFF_READ_ROLE` |
+| `RHFF_READ_ROLE` | Approved directory/reporting view access | None | None | None |
+| `RHFF_EDITOR_ROLE` | Secure-facade execution and approved audit-view access | None | None | `RHFF_READ_ROLE` |
 
 ## Least-privilege decisions
 
@@ -16,9 +16,9 @@
   privilege containing `ANY`.
 - `RHFF_APP` cannot create database objects because it has zero storage quota
   and no object-creation system privilege.
-- The application user will not receive direct table DML. Later phases grant
-  `SELECT` on approved views to `RHFF_READ_ROLE` and `EXECUTE` on the controlled
-  PL/SQL API to `RHFF_EDITOR_ROLE`.
+- The application user receives no direct table DML. `RHFF_READ_ROLE` receives
+  approved views. `RHFF_EDITOR_ROLE` receives `PKG_SECURE_FACILITY_API` and
+  `VW_AUDIT_ACTIVITY`, but not the core or security packages.
 - `SYS` is used only for installation and verification, not normal application
   work.
 

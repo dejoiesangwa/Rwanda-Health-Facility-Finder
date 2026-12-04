@@ -9,3 +9,7 @@ and expected 600-row reconciliation. Executable Oracle-specific tests belong in
 `sql/07_tests/`. `verify_phase6.py` checks the typed package API, exception and
 transaction controls, explicit cursor, bulk processing, window analytics,
 role grants and Phase 6 test coverage.
+
+`verify_phase7.py` checks the secure facade, schedule/holiday policy,
+autonomous denied logging, simple/compound triggers, least-privilege grants,
+injection tests and paired trace controls.

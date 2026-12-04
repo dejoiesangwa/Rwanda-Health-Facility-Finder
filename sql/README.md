@@ -17,5 +17,6 @@ Build Phase 5 completes the normalized schema, staging contract, validated
 transport, `run_phase5_load.sql` performs all Oracle-side transformation and
 reconciliation. Build Phase 6 completes `04_plsql/` with the assessed package,
 typed procedures, functions, cursor, bulk processing, analytical view and
-transaction tests. Build Phase 7 adds schedule restrictions, denied logging
-and triggers.
+transaction tests. Build Phase 7 completes `05_security/` with a secure facade,
+Rwanda-time and holiday restrictions, autonomous denied logging, triggers,
+least-privilege checks and trace controls.

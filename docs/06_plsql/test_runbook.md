@@ -32,6 +32,10 @@ This confirms the app user can execute the approved package and query the
 analytical view through roles. The Phase 5 table-denial test should continue to
 pass.
 
+This is the Phase 6 checkpoint test. After installing Phase 7, direct access to
+the core package is intentionally revoked; use
+`sql/07_tests/13_test_app_security_access.sql` instead.
+
 ## 4. Save observed evidence
 
 Spool the install and test output. Record the Oracle version, PDB, connected

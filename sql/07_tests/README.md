@@ -17,3 +17,11 @@ After Phase 6 installation:
 The Phase 6 owner tests also use savepoints and caller rollbacks. They cover a
 successful workflow, invalid operations, bulk processing, the explicit cursor,
 window analytics and transaction ownership without changing the 600-row load.
+
+After Phase 7 installation:
+
+1. connect as `RHFF_OWNER` and run `sql/run_phase7_owner_tests.sql`; then
+2. connect as `RHFF_APP` and run `13_test_app_security_access.sql`.
+
+The denied-operation test intentionally leaves one autonomous `DENIED` audit
+row. Other Phase 7 test data is rolled back.

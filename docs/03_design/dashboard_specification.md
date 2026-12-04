@@ -3,8 +3,8 @@
 ## Technology and location
 
 The interface will be built in an Oracle APEX workspace connected to the
-project's Oracle schema. APEX will query approved views and call PL/SQL package
-procedures. The application export will be stored under
+project's Oracle schema. APEX will query approved views and call only
+`PKG_SECURE_FACILITY_API` for modifications. The application export will be stored under
 `apex/application_export/`.
 
 Python is not part of the running dashboard. It is limited to the reproducible
@@ -55,8 +55,8 @@ network access. The facility report remains the primary search method.
 ## Page 5 — Review queue
 
 Editors filter reviews by status, reason, facility type and district. Opening a
-review provides actions to record a correction, resolve or dismiss it. Closed
-reviews are read-only.
+review provides secure-facade actions to record a correction, resolve or
+dismiss it. Closed reviews are read-only.
 
 ## Planned database views
 

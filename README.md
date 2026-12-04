@@ -15,14 +15,14 @@ review workflow.
 
 ## Current status
 
-**Build Phase 6 — PL/SQL business logic**
+**Build Phase 7 — Security, triggers and auditing**
 
 The foundation, 600-record dataset, database design and reproducible Oracle
-environment, schema and loading scripts are complete. Phase 6 adds the typed
-review-workflow package, reusable functions, exception and transaction control,
-explicit cursor, bulk processing, allowed-operation audit records and window
-analytics. Static verification is complete; live Oracle execution is recorded
-separately and is not claimed until the scripts run on the student's database.
+environment, schema, loading and PL/SQL business logic are complete. Phase 7
+adds a secure application facade, Rwanda-time editing restrictions, active
+holiday checks, autonomous denied-operation auditing, simple and compound
+triggers, least-privilege tests and SQL Trace/TKPROF instructions. Static
+verification is complete; live Oracle and trace output are recorded separately.
 
 See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the milestone checklist.
 
@@ -99,6 +99,7 @@ docs/03_design/           ERD, normalization and data dictionary
 docs/04_environment/      Oracle setup design and execution record
 docs/05_schema_load/      Schema/load runbook and execution record
 docs/06_plsql/            PL/SQL API, tests and execution record
+docs/07_security/         Security design, tests and trace/TKPROF runbook
 docs/04_testing/          Test plans, results and performance evidence
 docs/05_presentation/     Final presentation and demonstration materials
 sql/00_environment/       PDB, users, roles and tablespaces

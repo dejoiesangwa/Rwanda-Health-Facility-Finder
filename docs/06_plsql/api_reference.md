@@ -2,8 +2,10 @@
 
 Package: `RHFF_OWNER.PKG_FACILITY_DIRECTORY`
 
-The package uses `AUTHID DEFINER`. `RHFF_EDITOR_ROLE` receives `EXECUTE`, while
-the application user still has no direct update privilege on core tables.
+The package uses `AUTHID DEFINER`. At the Phase 6 checkpoint,
+`RHFF_EDITOR_ROLE` receives `EXECUTE`, while the application user has no direct
+update privilege on core tables. Phase 7 revokes that core grant and exposes
+the same application operations only through `PKG_SECURE_FACILITY_API`.
 
 ## Workflow procedures
 

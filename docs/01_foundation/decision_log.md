@@ -32,6 +32,11 @@
 | D-028 | 2026-12-04 | Keep transaction completion under caller control; package procedures use savepoints but never commit | Lets APEX or a demonstration combine operations and roll them back as one unit | Locked |
 | D-029 | 2026-12-04 | Write allowed audit events in Phase 6 and defer editing restrictions, denied autonomous logs and triggers to Phase 7 | Separates business workflow from the lecturer's security/trigger milestone without overclaiming | Locked |
 | D-030 | 2026-12-04 | Demonstrate bulk processing by synchronizing never-created missing-name and missing-coordinate reviews | Uses a real project task, remains idempotent and avoids artificial bulk updates | Locked |
+| D-031 | 2026-12-04 | Permit modifications Monday–Friday from 08:00 inclusive to 17:00 exclusive in `Africa/Kigali` time | Simple, deterministic office-hours policy for the examination; not presented as employment law | Locked |
+| D-032 | 2026-12-04 | Put security in `PKG_SECURE_FACILITY_API` and revoke application access to the Phase 6 core package | Preserves separation of concerns and prevents the application from bypassing schedule checks | Locked |
+| D-033 | 2026-12-04 | Keep allowed audit events transactional but commit denied events in one autonomous logging routine | Allowed evidence follows successful business work while denied evidence survives rollback | Locked |
+| D-034 | 2026-12-04 | Use a simple trigger for audit immutability and a compound trigger for holiday configuration auditing | Gives each required trigger type one clear, non-duplicated responsibility | Locked |
+| D-035 | 2026-12-04 | Version trace controls and a TKPROF runbook but never fabricate trace output | Performance evidence must come from the student's live Oracle session | Locked |
 
 ## Open decisions
 

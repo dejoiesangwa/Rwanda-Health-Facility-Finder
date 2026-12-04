@@ -4,7 +4,7 @@ Last updated: 4 December 2026
 
 ## Active milestone
 
-Build Phase 6 — PL/SQL business logic
+Build Phase 7 — Security, triggers and auditing
 
 ## Completed Phase 1 controls
 
@@ -107,6 +107,27 @@ Build Phase 6 — PL/SQL business logic
 - [x] Live Oracle execution record clearly marked pending
 - [x] Phase 6 milestone prepared for GitHub publication
 
+## Phase 7 completion checklist
+
+- [x] Monday–Friday 08:00–17:00 `Africa/Kigali` editing policy implemented
+- [x] Active public-holiday restriction implemented from `HOLIDAY`
+- [x] Owner-only deterministic session test clock implemented
+- [x] Secure application facade implemented around the Phase 6 package
+- [x] Editor access to the core package revoked to prevent policy bypass
+- [x] Allowed audit events retained in the caller transaction
+- [x] Denied audit events implemented with an autonomous transaction
+- [x] Append-only audit-log simple trigger implemented
+- [x] Multirow holiday-audit compound trigger implemented
+- [x] Approved editor audit view implemented
+- [x] Application least-privilege and bypass tests implemented
+- [x] Quote/comment SQL-injection value test implemented
+- [x] Session trace enable/disable scripts implemented without bind capture
+- [x] TKPROF live-evidence runbook and template implemented
+- [x] Guarded Phase 7 cleanup restores Phase 6 package access
+- [x] Static Phase 7 verification implemented
+- [x] Live Oracle and TKPROF evidence clearly marked pending
+- [x] Phase 7 milestone prepared for GitHub publication
+
 ## Build phase status
 
 | Build phase | Status | Main result |
@@ -117,7 +138,7 @@ Build Phase 6 — PL/SQL business logic
 | 4. Oracle environment setup | Complete | Reproducible PDB, users, roles and tablespace scripts |
 | 5. Schema and data loading | Complete | Normalized schema and reproducible 600-row load |
 | 6. PL/SQL business logic | Complete | Tested package API and window analytics |
-| 7. Security, triggers and auditing | Not started | Controlled and auditable operations |
+| 7. Security, triggers and auditing | Complete | Restricted, least-privilege and auditable operations |
 | 8. Oracle APEX interface | Not started | Search and review user interface |
 | 9. Integration and complete testing | Not started | Verified end-to-end system |
 | 10. Final documentation and presentation | Not started | Submission and demonstration package |
@@ -129,4 +150,5 @@ The following are intentionally deferred to later phases:
 - Live Oracle version, chosen PDB service and script execution results
 - Live Phase 5 schema/load reconciliation and database-test output
 - Live Phase 6 package compilation and database-test output
+- Live Phase 7 security tests and sanitized SQL Trace/TKPROF output
 - APEX workspace and connection details

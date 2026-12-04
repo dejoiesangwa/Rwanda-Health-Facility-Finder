@@ -45,7 +45,7 @@
 |---|---|
 | BR-25 | Visitors have read-only access through approved views. |
 | BR-26 | Editors call package procedures; they do not receive direct update or delete privileges on core tables. |
-| BR-27 | Restricted modifications are denied outside permitted weekdays or on an active public holiday. |
+| BR-27 | Restricted modifications are allowed Monday–Friday from 08:00 inclusive to 17:00 exclusive in `Africa/Kigali`, and denied on an active public holiday. |
 | BR-28 | Allowed and denied attempts record timestamp, database user, action, object, record key, outcome and reason. |
 | BR-29 | Denied-attempt logging survives the rejected business transaction using the required autonomous transaction design. |
 | BR-30 | Facility deletion is not part of the ordinary interface. Referential delete behavior is demonstrated in controlled tests. |

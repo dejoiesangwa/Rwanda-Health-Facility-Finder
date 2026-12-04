@@ -13,7 +13,7 @@ created.
 | Phase III | Use the required Oracle PDB, administration, users, privileges and tablespaces | 4 | Environment SQL, connection tests, privilege matrix and setup guide | Scripts and static verification complete; live execution record pending |
 | Phase IV | Implement schema, constraints, indexes, staging, loading, validation, views and referential-action tests | 5 | DDL, load logs, reconciliation and schema tests | Scripts and static verification complete; live Oracle evidence pending |
 | Phase V | Implement required procedures, functions, package, cursor, bulk processing, analytic functions, exceptions and transactions | 6 | PL/SQL source and positive/negative tests | Scripts and static verification complete; live Oracle evidence pending |
-| Phase VI | Implement editing restrictions, holidays, allowed/denied auditing, autonomous logging, simple/compound triggers, access and injection tests, and trace evidence | 7 | Security SQL, trigger tests, audit output and TKPROF evidence | Planned |
+| Phase VI | Implement editing restrictions, holidays, allowed/denied auditing, autonomous logging, simple/compound triggers, access and injection tests, and trace evidence | 7 | Security SQL, trigger tests, audit output and TKPROF evidence | Scripts and static verification complete; live Oracle/TKPROF evidence pending |
 | Phase VII | Deliver a complete repository, live innovation connected to the student's Oracle database, pipeline evidence, documentation, presentation and demonstration | 8–10 | APEX export, reports, guide, slides and demo checklist | Dashboard and demo designed; implementation planned |
 
 ## Cross-cutting controls

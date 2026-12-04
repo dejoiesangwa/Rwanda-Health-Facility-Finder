@@ -28,8 +28,9 @@ unmanageable.
 
 ## Flagging a listing
 
-The editor selects a facility, an active reason and a note. The PL/SQL package
-checks the editing schedule, facility, reason and duplicate-open-review rule.
+The editor selects a facility, an active reason and a note. The secure PL/SQL
+facade checks the editing schedule before the core package checks the facility,
+reason and duplicate-open-review rule.
 It creates the review and writes an allowed audit entry. A denied attempt is
 logged separately.
 
