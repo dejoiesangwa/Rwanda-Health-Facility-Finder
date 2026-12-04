@@ -8,11 +8,6 @@ SET VERIFY OFF
 WHENEVER SQLERROR EXIT SQL.SQLCODE
 
 CREATE OR REPLACE PACKAGE BODY pkg_facility_directory AS
-    FUNCTION session_username RETURN VARCHAR2 IS
-    BEGIN
-        RETURN SYS_CONTEXT('USERENV', 'SESSION_USER');
-    END session_username;
-
     PROCEDURE write_allowed_audit(
         p_action_name IN audit_log.action_name%TYPE,
         p_object_name IN audit_log.object_name%TYPE,
@@ -36,7 +31,7 @@ CREATE OR REPLACE PACKAGE BODY pkg_facility_directory AS
         ) VALUES (
             seq_audit_log.NEXTVAL,
             SYSTIMESTAMP,
-            session_username(),
+            SYS_CONTEXT('USERENV', 'SESSION_USER'),
             p_action_name,
             p_object_name,
             p_record_key,
@@ -120,7 +115,7 @@ CREATE OR REPLACE PACKAGE BODY pkg_facility_directory AS
             v_review_reason_id,
             'OPEN',
             v_note,
-            session_username(),
+            SYS_CONTEXT('USERENV', 'SESSION_USER'),
             SYSTIMESTAMP
         );
 
@@ -361,7 +356,7 @@ CREATE OR REPLACE PACKAGE BODY pkg_facility_directory AS
         UPDATE listing_review
            SET review_status = v_new_status,
                resolution_note = v_note,
-               closed_by = session_username(),
+               closed_by = SYS_CONTEXT('USERENV', 'SESSION_USER'),
                closed_at = SYSTIMESTAMP
          WHERE review_id = p_review_id;
 
@@ -507,7 +502,7 @@ CREATE OR REPLACE PACKAGE BODY pkg_facility_directory AS
                     v_reason_ids(item_index),
                     'OPEN',
                     v_notes(item_index),
-                    session_username(),
+                    SYS_CONTEXT('USERENV', 'SESSION_USER'),
                     SYSTIMESTAMP
                 );
 

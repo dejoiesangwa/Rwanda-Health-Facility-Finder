@@ -15,15 +15,15 @@ review workflow.
 
 ## Current status
 
-**Build Phase 8 — Oracle APEX interface prepared; live workspace evidence pending**
+**Build Phase 9 — integrated Oracle system tested on the real 600-row dataset**
 
 The foundation, 600-record dataset, database design, Oracle environment,
-schema, loading, PL/SQL business logic and security layers are complete as
-versioned source. Phase 8 adds six least-privilege APEX views, a precise
-five-page application contract, secured page processes, build/export guidance
-and a local read-only interface preview. Static verification is complete. The
-generated APEX export and runtime screenshots must still be captured from a
-real workspace connected to the student's Oracle database.
+schema, loading, PL/SQL business logic, security and APEX data contract are
+complete as versioned source. Phase 9 installs and exercises these layers in a
+real Oracle XE 21c `XEPDB1` database, adds rollback-only integration/recovery
+tests, preserves execution evidence and resolves three defects discovered only
+by live execution. The generated APEX application export and runtime
+screenshots are still committed only after a genuine workspace build.
 
 See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the milestone checklist.
 
@@ -102,6 +102,7 @@ docs/05_schema_load/      Schema/load runbook and execution record
 docs/06_plsql/            PL/SQL API, tests and execution record
 docs/07_security/         Security design, tests and trace/TKPROF runbook
 docs/08_apex/             APEX page catalog, build/export and demo runbooks
+docs/09_integration/      Live results, test plan, defects and recovery guide
 docs/04_testing/          Test plans, results and performance evidence
 docs/05_presentation/     Final presentation and demonstration materials
 sql/00_environment/       PDB, users, roles and tablespaces
@@ -112,6 +113,7 @@ sql/04_plsql/             Procedures, functions, packages and analytics
 sql/05_security/          Restrictions, triggers, auditing and permissions
 sql/06_views/             Reporting and APEX-facing views
 sql/07_tests/             Executable database tests
+sql/08_integration/       End-to-end, recovery and performance tests
 apex/                     APEX contract, processes, preview and export location
 python/                   Optional, limited dataset utilities
 tests/                    Cross-component verification material

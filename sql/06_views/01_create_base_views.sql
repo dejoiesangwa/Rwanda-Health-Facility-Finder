@@ -61,7 +61,11 @@ CREATE OR REPLACE VIEW vw_facility_type_summary AS
 SELECT facility_type.type_code,
        facility_type.type_name,
        COUNT(facility.facility_id) AS facility_count,
-       SUM(CASE WHEN facility.longitude IS NULL THEN 1 ELSE 0 END)
+       SUM(CASE
+               WHEN facility.facility_id IS NOT NULL
+                AND facility.longitude IS NULL THEN 1
+               ELSE 0
+           END)
            AS missing_coordinate_count
   FROM facility_type
   LEFT JOIN facility

@@ -7,14 +7,27 @@ SET VERIFY OFF
 WHENEVER SQLERROR EXIT SQL.SQLCODE
 
 CREATE OR REPLACE VIEW vw_apex_dashboard_kpi AS
-SELECT COUNT(*) AS total_facilities,
-       SUM(CASE WHEN longitude IS NOT NULL AND latitude IS NOT NULL THEN 1 ELSE 0 END)
-           AS facilities_with_coordinates,
-       SUM(CASE WHEN facility_name IS NULL THEN 1 ELSE 0 END)
-           AS facilities_missing_names,
-       (SELECT COUNT(*) FROM listing_review WHERE review_status = 'OPEN')
-           AS open_reviews
-  FROM facility;
+SELECT facility_totals.total_facilities,
+       facility_totals.facilities_with_coordinates,
+       facility_totals.facilities_missing_names,
+       review_totals.open_reviews
+  FROM (
+      SELECT COUNT(*) AS total_facilities,
+             SUM(
+                 CASE
+                     WHEN longitude IS NOT NULL AND latitude IS NOT NULL THEN 1
+                     ELSE 0
+                 END
+             ) AS facilities_with_coordinates,
+             SUM(CASE WHEN facility_name IS NULL THEN 1 ELSE 0 END)
+                 AS facilities_missing_names
+        FROM facility
+  ) facility_totals
+ CROSS JOIN (
+      SELECT COUNT(*) AS open_reviews
+        FROM listing_review
+       WHERE review_status = 'OPEN'
+  ) review_totals;
 
 CREATE OR REPLACE VIEW vw_apex_facility_directory AS
 SELECT facility.facility_id,

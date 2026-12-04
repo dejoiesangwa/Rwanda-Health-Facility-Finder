@@ -18,3 +18,9 @@ injection tests and paired trace controls.
 application contract, editor authorization, secure bind-variable page
 processes, static preview reconciliation, genuine-export status and live build
 runbook.
+
+`verify_phase9.py` checks the integration/recovery runners, the three live
+Oracle regression fixes, performance-plan evidence, sanitized live execution
+record and absence of the local temporary credentials. The executable owner
+and application integration suites are in `sql/08_integration/` and the two
+`sql/run_phase9_*_tests.sql` entry points.

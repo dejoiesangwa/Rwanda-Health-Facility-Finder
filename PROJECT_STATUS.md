@@ -4,7 +4,7 @@ Last updated: 4 December 2026
 
 ## Active milestone
 
-Build Phase 8 — Oracle APEX interface
+Build Phase 9 — Integration and complete testing
 
 ## Completed Phase 1 controls
 
@@ -141,8 +141,26 @@ Build Phase 8 — Oracle APEX interface
 - [x] APEX workspace build, smoke-test, export and import runbook completed
 - [x] Read-only local design preview created from verified project totals
 - [x] Automated Phase 8 static verification implemented
+- [x] Oracle APEX 24.2 and ORDS 26.3.1 installed and validated locally
+- [x] `RHFF_WORKSPACE` created for `RHFF_APP` with editor and visitor accounts
 - [ ] Live APEX workspace build and editor/visitor smoke tests recorded
 - [ ] Genuine APEX-generated complete and split exports committed
+
+## Phase 9 completion checklist
+
+- [x] Oracle XE 21c `XEPDB1` selected and the full project installed live
+- [x] Prepared 600-row CSV transported into staging with zero rejected rows
+- [x] Schema, base views, PL/SQL, security and APEX support compiled live
+- [x] Three Oracle-only code defects corrected and regression-tested
+- [x] Integrated state reconciled to 600 / 554 / 27 / 73
+- [x] Secure open/correct/close workflow executed through the final facade
+- [x] Caller rollback restored review, facility and allowed-audit state
+- [x] Constraint, negative, cursor, bulk, analytics and transaction tests passed
+- [x] Schedule, holiday, denial, trigger and injection-value tests passed
+- [x] `RHFF_APP` least-privilege and APEX contract tests passed
+- [x] Function-based name index shown by Oracle `INDEX RANGE SCAN`
+- [x] Recovery runbook, defect log and sanitized live record completed
+- [x] Automated Phase 9 repository verification passed
 
 ## Build phase status
 
@@ -155,16 +173,14 @@ Build Phase 8 — Oracle APEX interface
 | 5. Schema and data loading | Complete | Normalized schema and reproducible 600-row load |
 | 6. PL/SQL business logic | Complete | Tested package API and window analytics |
 | 7. Security, triggers and auditing | Complete | Restricted, least-privilege and auditable operations |
-| 8. Oracle APEX interface | Source complete; live workspace/export pending | Five-page search and secure review interface contract |
-| 9. Integration and complete testing | Not started | Verified end-to-end system |
+| 8. Oracle APEX interface | Database/runtime installed; live workspace app/export pending | Five-page search and secure review interface contract |
+| 9. Integration and complete testing | Complete | Live-tested 600-row Oracle system and recovery evidence |
 | 10. Final documentation and presentation | Not started | Submission and demonstration package |
 
 ## Current verification items
 
-The following are intentionally deferred to later phases:
+The following are intentionally deferred to the remaining interface/final phase:
 
-- Live Oracle version, chosen PDB service and script execution results
-- Live Phase 5 schema/load reconciliation and database-test output
-- Live Phase 6 package compilation and database-test output
-- Live Phase 7 security tests and sanitized SQL Trace/TKPROF output
-- Live APEX workspace build, application ID, smoke-test evidence and generated export
+- Live APEX workspace application ID, visitor/editor smoke-test evidence and generated export
+- Optional sanitized SQL Trace/TKPROF capture if the lecturer requests the file evidence
+- Final documentation, presentation, screenshots and demonstration rehearsal

@@ -10,6 +10,7 @@ Scripts are organized in execution order:
 6. `05_security/` — restrictions, triggers, audit and permissions
 7. `06_views/` — reporting and APEX-facing views
 8. `07_tests/` — executable database verification
+9. `08_integration/` — end-to-end workflow, recovery and execution-plan evidence
 
 Build Phase 5 completes the normalized schema, staging contract, validated
 600-row loading pipeline, base views, database tests and guarded schema cleanup.
@@ -23,3 +24,10 @@ least-privilege checks and trace controls. Build Phase 8 extends `06_views/`
 with six APEX contract views and exact clean-load reconciliation.
 `install_phase8_apex_support.sql` is the Phase 8 database entrypoint; all APEX
 modifications continue through the Phase 7 secure facade.
+
+Build Phase 9 adds `run_phase9_owner_tests.sql` and
+`run_phase9_app_tests.sql`. Together they verify the final 600-row baseline,
+secure workflow, caller-controlled rollback, restrictions, auditing, triggers,
+least privilege, APEX KPI contract and a reproducible Oracle execution plan.
+Run both entry points from this `sql` directory so their relative includes are
+unambiguous.

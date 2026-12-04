@@ -12,5 +12,6 @@ lecturer requirement.
 - `06_plsql/` — package API, PL/SQL test runbook and execution record
 - `07_security/` — restrictions, triggers, audit and trace/TKPROF evidence
 - `08_apex/` — APEX build/export, page catalog, live demo and execution record
+- `09_integration/` — live Oracle results, integrated tests, defects and recovery
 - `04_testing/` — test plans, results, security and performance evidence
 - `05_presentation/` — user guide, slides and live-demo materials

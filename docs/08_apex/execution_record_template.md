@@ -1,37 +1,39 @@
 # Phase 8 live execution record
 
-Status: **PENDING — fill only from the real Oracle APEX environment.**
+Status: **PLATFORM VERIFIED — application pages, smoke tests and export pending.**
 
 ## Local availability check — 4 December 2026
 
-A read-only SYSDBA check confirmed that local Oracle XE 21c was running and
-that its open PDBs were readable. `DBA_REGISTRY` returned no `APEX` component
-and `DBA_USERS` returned neither `RHFF_OWNER` nor `RHFF_APP` in the checked
-PDBs. Therefore no APEX workspace build or export was claimed. Install the
-project database phases in the chosen PDB and obtain an APEX-enabled workspace
-before completing the record below.
+The project database and Oracle APEX were installed after the initial
+availability check. `DBA_REGISTRY` now reports Oracle APEX 24.2.0 as `VALID`
+with zero invalid `APEX_240200` objects. ORDS 26.3.1 is configured with an
+isolated Microsoft OpenJDK 21 runtime, and the local APEX sign-in endpoint
+returned HTTP 200. `RHFF_WORKSPACE` is associated with `RHFF_APP`; one
+administrator/editor and one visitor account were created locally. Passwords
+are not recorded in Git.
 
 ## Environment
 
 | Item | Observed value |
 |---|---|
-| Execution date/time and timezone | PENDING |
-| Oracle Database version | PENDING |
-| PDB/service name | PENDING |
-| APEX version | PENDING |
-| Workspace (non-secret identifier) | PENDING |
-| Parsing schema | expected `RHFF_APP` |
+| Execution date/time and timezone | 4 December 2026, Africa/Cairo |
+| Oracle Database version | Oracle Database XE 21c |
+| PDB/service name | `XEPDB1` |
+| APEX version | 24.2.0 (`VALID`) |
+| ORDS / Java | ORDS 26.3.1 / Microsoft OpenJDK 21.0.13.1 |
+| Workspace (non-secret identifier) | `RHFF_WORKSPACE` |
+| Parsing schema | `RHFF_APP` |
 | Application ID | expected `100`, PENDING |
 
 ## Database contract results
 
 | Check | Expected | Observed |
 |---|---:|---:|
-| Valid APEX views | 6 | PENDING |
-| Facilities | 600 | PENDING |
-| Coordinate-ready facilities | 554 | PENDING |
-| Missing facility names | 27 | PENDING |
-| Baseline open reviews | 73 | PENDING |
+| Valid APEX views | 6 | 6 |
+| Facilities | 600 | 600 |
+| Coordinate-ready facilities | 554 | 554 |
+| Missing facility names | 27 | 27 |
+| Baseline open reviews | 73 | 73 |
 
 ## APEX smoke tests
 

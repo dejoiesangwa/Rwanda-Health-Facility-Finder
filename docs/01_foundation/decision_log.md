@@ -42,8 +42,12 @@
 | D-038 | 2026-12-04 | Route every APEX modification through `PKG_SECURE_FACILITY_API` | Reuses PL/SQL validation, schedule restrictions, transactions and auditing | Locked |
 | D-039 | 2026-12-04 | Generate the application export only from a real APEX workspace | A handwritten export would be false evidence and might not import | Locked |
 | D-040 | 2026-12-04 | Include a labelled, read-only local preview as a design aid only | Lets the student inspect the interface before workspace access without misrepresenting it as APEX | Locked |
+| D-041 | 2026-12-04 | Use `XEPDB1` as the verified local project PDB | Oracle XE 21c was already installed locally and the complete 600-row system executed successfully there | Verified |
+| D-042 | 2026-12-04 | Make Phase 9 integration demonstrations rollback-only | Repeated tests must prove the workflow without changing the clean 600-facility and 73-open-review baseline | Locked |
+| D-043 | 2026-12-04 | Record and regression-test every defect found by live Oracle execution | Static checks cannot substitute for package compilation, view execution and cross-account testing | Locked |
+| D-044 | 2026-12-04 | Keep APEX/ORDS binaries and local passwords outside Git while recording only sanitized versions and results | Runtime tools and credentials are machine-specific; repository evidence must remain portable and safe | Locked |
+| D-045 | 2026-12-04 | Use separate APEX editor and visitor accounts in `RHFF_WORKSPACE` | Makes the authorization difference demonstrable without giving a visitor development privileges | Locked |
 
 ## Open decisions
 
-- Which installed Oracle PDB service will host the project during the live run
 - Whether the optional APEX map is reliable enough to include in the live demo
