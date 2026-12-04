@@ -15,4 +15,7 @@ Build Phase 5 completes the normalized schema, staging contract, validated
 600-row loading pipeline, base views, database tests and guarded schema cleanup.
 `install_phase5_structure.sql` creates the structure; after the Python staging
 transport, `run_phase5_load.sql` performs all Oracle-side transformation and
-reconciliation. Build Phase 6 adds the assessed PL/SQL business package.
+reconciliation. Build Phase 6 completes `04_plsql/` with the assessed package,
+typed procedures, functions, cursor, bulk processing, analytical view and
+transaction tests. Build Phase 7 adds schedule restrictions, denied logging
+and triggers.

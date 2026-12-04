@@ -28,6 +28,10 @@
 | D-024 | 2026-12-03 | Limit Python to inserting prepared CSV values into `STG_FACILITY_IMPORT` | Keeps Oracle SQL responsible for validation, classification, normalization and reconciliation | Locked |
 | D-025 | 2026-12-03 | Implement all surrogate keys with explicit sequences and all integrity rules with named constraints | Makes the Oracle design visible, testable and easy to explain in the examination | Locked |
 | D-026 | 2026-12-03 | Make the load fail unless all expected 600 rows, 5 provinces, 30 districts and review counts reconcile | Prevents a partial or silently changed dataset from appearing successful | Locked |
+| D-027 | 2026-12-04 | Use three typed facility-correction procedures instead of a generic dynamic field/value update | Removes dynamic SQL, keeps validation explicit and is easier to explain safely | Locked |
+| D-028 | 2026-12-04 | Keep transaction completion under caller control; package procedures use savepoints but never commit | Lets APEX or a demonstration combine operations and roll them back as one unit | Locked |
+| D-029 | 2026-12-04 | Write allowed audit events in Phase 6 and defer editing restrictions, denied autonomous logs and triggers to Phase 7 | Separates business workflow from the lecturer's security/trigger milestone without overclaiming | Locked |
+| D-030 | 2026-12-04 | Demonstrate bulk processing by synchronizing never-created missing-name and missing-coordinate reviews | Uses a real project task, remains idempotent and avoids artificial bulk updates | Locked |
 
 ## Open decisions
 

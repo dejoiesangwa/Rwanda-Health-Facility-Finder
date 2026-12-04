@@ -15,14 +15,14 @@ review workflow.
 
 ## Current status
 
-**Build Phase 5 — Schema and data loading**
+**Build Phase 6 — PL/SQL business logic**
 
 The foundation, 600-record dataset, database design and reproducible Oracle
-environment scripts are complete. Phase 5 adds the eight normalized tables,
-staging contract, Python-to-Oracle transport, Oracle validation and loading,
-automatic review candidates, reporting views and exact reconciliation tests.
-Static verification is complete; live Oracle execution is recorded separately
-and is not claimed until the scripts run on the student's database.
+environment, schema and loading scripts are complete. Phase 6 adds the typed
+review-workflow package, reusable functions, exception and transaction control,
+explicit cursor, bulk processing, allowed-operation audit records and window
+analytics. Static verification is complete; live Oracle execution is recorded
+separately and is not claimed until the scripts run on the student's database.
 
 See [PROJECT_STATUS.md](PROJECT_STATUS.md) for the milestone checklist.
 
@@ -98,6 +98,7 @@ docs/02_dataset/          Dataset card and profiling outputs
 docs/03_design/           ERD, normalization and data dictionary
 docs/04_environment/      Oracle setup design and execution record
 docs/05_schema_load/      Schema/load runbook and execution record
+docs/06_plsql/            PL/SQL API, tests and execution record
 docs/04_testing/          Test plans, results and performance evidence
 docs/05_presentation/     Final presentation and demonstration materials
 sql/00_environment/       PDB, users, roles and tablespaces

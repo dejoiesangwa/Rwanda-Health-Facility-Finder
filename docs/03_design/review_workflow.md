@@ -35,16 +35,18 @@ logged separately.
 
 ## Recording a correction
 
-The correction procedure accepts a review ID, a controlled field code and a
-new value. The first implementation supports these fields:
+The correction API accepts a review ID through one of three typed procedures.
+This avoids dynamic SQL while supporting these fields:
 
 - facility name;
 - facility type;
 - longitude and latitude together; and
 - district when a verified coordinate mapping is available.
 
-PL/SQL validates and applies the typed value. The audit entry preserves the old
-and new values. The review remains open until the editor explicitly closes it.
+`correct_facility_name`, `correct_facility_type` and
+`correct_facility_location` validate and apply their typed values. The audit
+entry preserves the old and new values. The review remains open until the
+editor explicitly closes it.
 
 ## Closing a review
 

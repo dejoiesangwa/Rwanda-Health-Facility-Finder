@@ -6,4 +6,6 @@ and approved design. `verify_phase4.py` statically checks the Oracle environment
 scripts, secret controls and guarded cleanup. `test_oracle_loader.py` and
 `verify_phase5.py` check the staging transport, schema, load order, view grants
 and expected 600-row reconciliation. Executable Oracle-specific tests belong in
-`sql/07_tests/`.
+`sql/07_tests/`. `verify_phase6.py` checks the typed package API, exception and
+transaction controls, explicit cursor, bulk processing, window analytics,
+role grants and Phase 6 test coverage.

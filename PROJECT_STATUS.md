@@ -1,10 +1,10 @@
 # Project status
 
-Last updated: 3 December 2026
+Last updated: 4 December 2026
 
 ## Active milestone
 
-Build Phase 5 — Schema and data loading
+Build Phase 6 — PL/SQL business logic
 
 ## Completed Phase 1 controls
 
@@ -88,6 +88,25 @@ Build Phase 5 — Schema and data loading
 - [x] Live Oracle execution record clearly marked pending
 - [x] Phase 5 milestone prepared for GitHub publication
 
+## Phase 6 completion checklist
+
+- [x] Definer-rights `PKG_FACILITY_DIRECTORY` API implemented
+- [x] Review opening, typed correction and terminal closure procedures implemented
+- [x] Display-name and open-review-count functions implemented
+- [x] Friendly application errors and named exception paths implemented
+- [x] Procedure savepoints and caller-controlled transaction behavior implemented
+- [x] Parameterized explicit cursor demonstration implemented
+- [x] `BULK COLLECT` and `FORALL` candidate synchronization implemented
+- [x] Allowed-operation audit rows included in the caller transaction
+- [x] Window analytics implemented with `COUNT`, `AVG` and `DENSE_RANK`
+- [x] Package and analytical view granted through least-privilege roles
+- [x] Positive, negative, bulk, cursor, analytics and transaction tests implemented
+- [x] Application-role package/view access test implemented
+- [x] Guarded Phase 6 cleanup preserves schema and data
+- [x] Static Phase 6 verification implemented
+- [x] Live Oracle execution record clearly marked pending
+- [x] Phase 6 milestone prepared for GitHub publication
+
 ## Build phase status
 
 | Build phase | Status | Main result |
@@ -97,7 +116,7 @@ Build Phase 5 — Schema and data loading
 | 3. Database analysis and design | Complete | Requirements, ERD and data dictionary |
 | 4. Oracle environment setup | Complete | Reproducible PDB, users, roles and tablespace scripts |
 | 5. Schema and data loading | Complete | Normalized schema and reproducible 600-row load |
-| 6. PL/SQL business logic | Not started | Tested package and analytics |
+| 6. PL/SQL business logic | Complete | Tested package API and window analytics |
 | 7. Security, triggers and auditing | Not started | Controlled and auditable operations |
 | 8. Oracle APEX interface | Not started | Search and review user interface |
 | 9. Integration and complete testing | Not started | Verified end-to-end system |
@@ -109,4 +128,5 @@ The following are intentionally deferred to later phases:
 
 - Live Oracle version, chosen PDB service and script execution results
 - Live Phase 5 schema/load reconciliation and database-test output
+- Live Phase 6 package compilation and database-test output
 - APEX workspace and connection details

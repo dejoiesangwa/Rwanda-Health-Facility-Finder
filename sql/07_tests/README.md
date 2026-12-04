@@ -8,3 +8,12 @@ After the complete Phase 5 load:
 
 The constraint tests create clearly labelled test rows only inside a
 transaction and roll them back. The 600 real facility rows remain unchanged.
+
+After Phase 6 installation:
+
+1. connect as `RHFF_OWNER` and run `sql/run_phase6_owner_tests.sql`; then
+2. connect as `RHFF_APP` and run `08_test_app_package_access.sql`.
+
+The Phase 6 owner tests also use savepoints and caller rollbacks. They cover a
+successful workflow, invalid operations, bulk processing, the explicit cursor,
+window analytics and transaction ownership without changing the 600-row load.
