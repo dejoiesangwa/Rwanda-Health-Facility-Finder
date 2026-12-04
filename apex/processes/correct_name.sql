@@ -1,0 +1,9 @@
+-- APEX page 5 process: CORRECT_NAME
+-- Point: After Submit; Server-side condition: Request = CORRECT_NAME
+-- Authorization scheme: IS_EDITOR
+BEGIN
+    rhff_owner.pkg_secure_facility_api.correct_facility_name(
+        p_review_id => :P5_REVIEW_ID,
+        p_new_name  => :P5_NEW_NAME
+    );
+END;

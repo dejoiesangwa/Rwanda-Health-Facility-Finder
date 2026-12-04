@@ -13,3 +13,8 @@ role grants and Phase 6 test coverage.
 `verify_phase7.py` checks the secure facade, schedule/holiday policy,
 autonomous denied logging, simple/compound triggers, least-privilege grants,
 injection tests and paired trace controls.
+
+`verify_phase8.py` checks the six APEX-facing views, clean-load totals, five-page
+application contract, editor authorization, secure bind-variable page
+processes, static preview reconciliation, genuine-export status and live build
+runbook.

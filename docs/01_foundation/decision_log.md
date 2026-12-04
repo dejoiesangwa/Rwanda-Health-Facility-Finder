@@ -37,9 +37,13 @@
 | D-033 | 2026-12-04 | Keep allowed audit events transactional but commit denied events in one autonomous logging routine | Allowed evidence follows successful business work while denied evidence survives rollback | Locked |
 | D-034 | 2026-12-04 | Use a simple trigger for audit immutability and a compound trigger for holiday configuration auditing | Gives each required trigger type one clear, non-duplicated responsibility | Locked |
 | D-035 | 2026-12-04 | Version trace controls and a TKPROF runbook but never fabricate trace output | Performance evidence must come from the student's live Oracle session | Locked |
+| D-036 | 2026-12-04 | Use `RHFF_APP` as the APEX parsing schema and expose only six purpose-built views | Preserves the owner/application separation and keeps page queries small | Locked |
+| D-037 | 2026-12-04 | Keep APEX to five pages and make the map optional | Covers search and review clearly without making the exam depend on external tiles | Locked |
+| D-038 | 2026-12-04 | Route every APEX modification through `PKG_SECURE_FACILITY_API` | Reuses PL/SQL validation, schedule restrictions, transactions and auditing | Locked |
+| D-039 | 2026-12-04 | Generate the application export only from a real APEX workspace | A handwritten export would be false evidence and might not import | Locked |
+| D-040 | 2026-12-04 | Include a labelled, read-only local preview as a design aid only | Lets the student inspect the interface before workspace access without misrepresenting it as APEX | Locked |
 
 ## Open decisions
 
 - Which installed Oracle PDB service will host the project during the live run
-- Exact editing hours within the lecturer's weekday/public-holiday requirement
 - Whether the optional APEX map is reliable enough to include in the live demo

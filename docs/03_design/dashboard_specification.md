@@ -58,16 +58,21 @@ Editors filter reviews by status, reason, facility type and district. Opening a
 review provides secure-facade actions to record a correction, resolve or
 dismiss it. Closed reviews are read-only.
 
-## Planned database views
+## Implemented Phase 8 database contract
 
 | View | Purpose |
 |---|---|
-| `V_FACILITY_DIRECTORY` | Joined facility, type, district, province and open-review count |
-| `V_DASHBOARD_KPI` | One-row totals for the four KPI cards |
-| `V_FACILITY_BY_PROVINCE` | Chart counts by province, including unassigned |
-| `V_FACILITY_BY_TYPE` | Chart counts by controlled type |
-| `V_REVIEW_SUMMARY` | Review counts by status and reason |
-| `V_REVIEW_QUEUE` | Editor-facing review detail |
+| `VW_APEX_FACILITY_DIRECTORY` | Joined search, detail, chart and map fields with open-review count |
+| `VW_APEX_DASHBOARD_KPI` | One-row totals for the four KPI cards |
+| `VW_APEX_REVIEW_QUEUE` | Editor-facing review detail and summary source |
+| `VW_APEX_TYPE_LOV` | Active controlled facility types |
+| `VW_APEX_REASON_LOV` | Active controlled review reasons |
+| `VW_APEX_DISTRICT_LOV` | Province-qualified district values |
+
+Province/type charts group the directory view and review charts group the
+queue view, avoiding three unnecessary summary views. The versioned page
+queries and processes are under `apex/`; live APEX execution remains separate
+evidence.
 
 ## Live demonstration
 

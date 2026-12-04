@@ -19,4 +19,7 @@ reconciliation. Build Phase 6 completes `04_plsql/` with the assessed package,
 typed procedures, functions, cursor, bulk processing, analytical view and
 transaction tests. Build Phase 7 completes `05_security/` with a secure facade,
 Rwanda-time and holiday restrictions, autonomous denied logging, triggers,
-least-privilege checks and trace controls.
+least-privilege checks and trace controls. Build Phase 8 extends `06_views/`
+with six APEX contract views and exact clean-load reconciliation.
+`install_phase8_apex_support.sql` is the Phase 8 database entrypoint; all APEX
+modifications continue through the Phase 7 secure facade.

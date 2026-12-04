@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Static preview of the Rwanda Health Facility Finder Oracle APEX interface">
+  <title>Rwanda Health Facility Finder — APEX Preview</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="preview-banner" role="note">
+    Static design preview — production application is Oracle APEX connected to Oracle Database
+  </div>
+  <header class="app-header">
+    <a class="brand" href="#overview" aria-label="Rwanda Health Facility Finder home">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <span><strong>Rwanda Health</strong><small>Facility Finder</small></span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#overview" data-page-link="overview" class="active">Overview</a>
+      <a href="#directory" data-page-link="directory">Facility Directory</a>
+      <a href="#map" data-page-link="map">Map</a>
+      <a href="#reviews" data-page-link="reviews">Review Queue</a>
+    </nav>
+    <div class="user-chip"><span>DE</span> Demo Editor</div>
+  </header>
+
+  <main>
+    <section class="page active" id="overview" data-page="overview">
+      <div class="page-heading">
+        <div><p class="eyebrow">Directory health</p><h1>Overview</h1><p>Live values will come from Oracle views.</p></div>
+        <span class="status-pill"><i></i> Clean-load baseline</span>
+      </div>
+
+      <div class="kpi-grid" aria-label="Key project counts">
+        <article class="kpi"><span class="kpi-icon blue">⌂</span><div><strong>600</strong><span>Total facilities</span></div></article>
+        <article class="kpi"><span class="kpi-icon green">⌖</span><div><strong>554</strong><span>With coordinates</span></div></article>
+        <article class="kpi"><span class="kpi-icon amber">Aa</span><div><strong>27</strong><span>Missing names</span></div></article>
+        <article class="kpi"><span class="kpi-icon red">!</span><div><strong>73</strong><span>Open reviews</span></div></article>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="panel wide">
+          <div class="panel-heading"><div><h2>Facilities by province</h2><p>Coordinate-derived location; missing coordinates stay unassigned.</p></div><span>600 total</span></div>
+          <div class="bar-chart" id="province-chart" aria-label="Facilities by province chart"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><div><h2>Facility types</h2><p>Controlled Oracle categories</p></div></div>
+          <div class="type-list" id="type-chart" aria-label="Facility types chart"></div>
+        </article>
+        <article class="panel review-focus">
+          <p class="eyebrow">Verification workflow</p>
+          <h2>73 listings need review</h2>
+          <p>Editors verify source issues, apply typed corrections through PL/SQL, and close each review with an audit trail.</p>
+          <button type="button" data-go="reviews">Open review queue <span>→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="page" id="directory" data-page="directory">
+      <div class="page-heading"><div><p class="eyebrow">600 real records</p><h1>Facility Directory</h1><p>Search the verified Rwanda Healthsites project extract.</p></div></div>
+      <div class="filter-panel">
+        <label>Facility name<input id="name-filter" type="search" placeholder="Search a facility"></label>
+        <label>Type<select id="type-filter"><option value="">All types</option></select></label>
+        <label>Province<select id="province-filter"><option value="">All provinces</option></select></label>
+        <button type="button" id="clear-filters" class="secondary">Clear</button>
+      </div>
+      <article class="panel table-panel">
+        <div class="panel-heading"><div><h2>Search results</h2><p id="result-count">Showing preview records</p></div><span class="db-badge">Oracle view</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Facility</th><th>Type</th><th>Province</th><th>District</th><th>Coordinates</th><th></th></tr></thead>
+            <tbody id="facility-rows"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section class="page" id="map" data-page="map">
+      <div class="page-heading"><div><p class="eyebrow">Optional examination view</p><h1>Facility Map</h1><p>Only the 554 listings with complete coordinates are eligible.</p></div></div>
+      <article class="panel map-placeholder">
+        <div class="map-grid" aria-hidden="true"></div>
+        <div class="map-copy"><span>⌖</span><h2>APEX Map Region</h2><p>The live application plots Oracle longitude and latitude. This preview does not request external map tiles.</p><strong>554 map-ready · 46 intentionally excluded</strong></div>
+      </article>
+    </section>
+
+    <section class="page" id="reviews" data-page="reviews">
+      <div class="page-heading"><div><p class="eyebrow">Editor area</p><h1>Review Queue</h1><p>Resolve data-quality issues through the secure PL/SQL facade.</p></div><span class="editor-pill">Editor only</span></div>
+      <div class="review-layout">
+        <article class="panel table-panel">
+          <div class="panel-heading"><div><h2>Open reviews</h2><p>Baseline count: 73</p></div><span class="db-badge">Secure view</span></div>
+          <div class="review-list" id="review-list"></div>
+        </article>
+        <aside class="panel action-panel">
+          <p class="eyebrow">Selected review</p>
+          <h2 id="selected-review-title">Choose a review</h2>
+          <p id="selected-review-copy">Select a listing to see the controlled actions.</p>
+          <label>Verified correction<input type="text" disabled placeholder="Available in live APEX"></label>
+          <label>Resolution note<textarea disabled placeholder="Required before closing"></textarea></label>
+          <button type="button" disabled>Resolve through PL/SQL</button>
+          <small>Disabled in this static preview. The live button calls <code>PKG_SECURE_FACILITY_API</code>.</small>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Rwanda Health Facility Finder</span><span>Oracle Database · PL/SQL · Oracle APEX</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

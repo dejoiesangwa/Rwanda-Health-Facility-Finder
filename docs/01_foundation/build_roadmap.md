@@ -66,8 +66,10 @@ and negative tests and no application password is committed.
 Create the facility search, details, review queue, review actions and compact
 dashboard. Route modifications through PL/SQL APIs and export the application.
 
-**Exit criteria:** The interface uses the student's Oracle database and the
-export can be versioned in Git.
+**Exit criteria:** The interface contract, secured processes and database views
+are versioned and verified. In the live environment the interface uses the
+student's Oracle database, passes visitor/editor smoke tests and produces a
+genuine APEX export for Git.
 
 ## Build Phase 9 — Integration and complete testing
 

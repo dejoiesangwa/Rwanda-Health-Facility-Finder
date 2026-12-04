@@ -4,7 +4,7 @@ Last updated: 4 December 2026
 
 ## Active milestone
 
-Build Phase 7 — Security, triggers and auditing
+Build Phase 8 — Oracle APEX interface
 
 ## Completed Phase 1 controls
 
@@ -128,6 +128,22 @@ Build Phase 7 — Security, triggers and auditing
 - [x] Live Oracle and TKPROF evidence clearly marked pending
 - [x] Phase 7 milestone prepared for GitHub publication
 
+## Phase 8 completion checklist
+
+- [x] Six least-privilege APEX contract views implemented
+- [x] Clean-load KPI, directory, queue and LOV reconciliation implemented
+- [x] Five-page Oracle APEX application manifest documented
+- [x] Visitor and editor navigation/authorization behavior defined
+- [x] Facility directory filters and details workflow defined
+- [x] Optional 554-point map query and offline fallback defined
+- [x] All five editor actions routed through `PKG_SECURE_FACILITY_API`
+- [x] Bind variables used; direct DML, dynamic SQL and page-process commits excluded
+- [x] APEX workspace build, smoke-test, export and import runbook completed
+- [x] Read-only local design preview created from verified project totals
+- [x] Automated Phase 8 static verification implemented
+- [ ] Live APEX workspace build and editor/visitor smoke tests recorded
+- [ ] Genuine APEX-generated complete and split exports committed
+
 ## Build phase status
 
 | Build phase | Status | Main result |
@@ -139,7 +155,7 @@ Build Phase 7 — Security, triggers and auditing
 | 5. Schema and data loading | Complete | Normalized schema and reproducible 600-row load |
 | 6. PL/SQL business logic | Complete | Tested package API and window analytics |
 | 7. Security, triggers and auditing | Complete | Restricted, least-privilege and auditable operations |
-| 8. Oracle APEX interface | Not started | Search and review user interface |
+| 8. Oracle APEX interface | Source complete; live workspace/export pending | Five-page search and secure review interface contract |
 | 9. Integration and complete testing | Not started | Verified end-to-end system |
 | 10. Final documentation and presentation | Not started | Submission and demonstration package |
 
@@ -151,4 +167,4 @@ The following are intentionally deferred to later phases:
 - Live Phase 5 schema/load reconciliation and database-test output
 - Live Phase 6 package compilation and database-test output
 - Live Phase 7 security tests and sanitized SQL Trace/TKPROF output
-- APEX workspace and connection details
+- Live APEX workspace build, application ID, smoke-test evidence and generated export

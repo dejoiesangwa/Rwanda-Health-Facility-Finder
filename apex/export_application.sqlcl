@@ -1,0 +1,12 @@
+-- Run from the apex/application_export directory with Oracle SQLcl.
+-- Connect interactively; never place a password in this file or Git.
+-- Example SQLcl session:
+--   sql /nolog
+--   connect RHFF_APP@<project-service>
+--   apex export -applicationid 100
+--   apex export -applicationid 100 -split
+--   exit
+--
+-- The first command creates the complete readable f100.sql export. The second
+-- creates split source-control files. If the live application ID is not 100,
+-- use its actual numeric ID and update the manifest and execution record.

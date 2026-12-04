@@ -1,0 +1,75 @@
+application:
+  name: Rwanda Health Facility Finder
+  alias: RHFF
+  target_application_id: 100
+  parsing_schema: RHFF_APP
+  authentication: APEX Accounts
+  session_state_protection: enabled
+  deep_linking: disabled
+  friendly_urls: enabled
+
+authorization_schemes:
+  - name: IS_EDITOR
+    type: PL/SQL Function Returning Boolean
+    expression: "return apex_util.current_user_in_group('RHFF_EDITOR');"
+
+shared_lovs:
+  - name: FACILITY_TYPES
+    query: "select display_value, return_value from rhff_owner.vw_apex_type_lov order by display_value"
+  - name: REVIEW_REASONS
+    query: "select display_value, return_value from rhff_owner.vw_apex_reason_lov order by display_value"
+  - name: DISTRICTS
+    query: "select display_value, district_id from rhff_owner.vw_apex_district_lov order by display_value"
+  - name: REVIEW_STATUS
+    static_values: [OPEN, RESOLVED, DISMISSED]
+
+navigation:
+  - {page: 1, label: Overview, icon: fa-dashboard}
+  - {page: 2, label: Facility Directory, icon: fa-search}
+  - {page: 4, label: Map, icon: fa-map}
+  - {page: 5, label: Review Queue, icon: fa-check-square, authorization: IS_EDITOR}
+
+pages:
+  - id: 1
+    name: Overview
+    mode: Normal
+    regions: [KPI Cards, Facilities by Province, Facilities by Type, Open Reviews by Reason]
+  - id: 2
+    name: Facility Directory
+    mode: Normal
+    regions: [Search Filters, Facility Interactive Report]
+    items: [P2_NAME, P2_TYPE_CODE, P2_PROVINCE, P2_DISTRICT_ID, P2_REVIEW_STATE]
+  - id: 3
+    name: Facility Details
+    mode: Normal
+    regions: [Facility Details, Review History, Flag for Review]
+    items: [P3_FACILITY_ID, P3_REASON_CODE, P3_REVIEW_NOTE, P3_NEW_REVIEW_ID]
+    processes: [OPEN_REVIEW]
+    authorization: public page with editor-only action region
+  - id: 4
+    name: Map
+    mode: Normal
+    regions: [Facility Map, Offline Notice]
+  - id: 5
+    name: Review Queue
+    mode: Normal
+    regions: [Review Filters, Review Interactive Report, Correct Name, Correct Type, Correct Location, Close Review]
+    items: [P5_REVIEW_ID, P5_NEW_NAME, P5_NEW_TYPE_CODE, P5_LONGITUDE, P5_LATITUDE, P5_DISTRICT_BOUNDARY_ID, P5_NEW_STATUS, P5_RESOLUTION_NOTE]
+    processes: [CORRECT_NAME, CORRECT_TYPE, CORRECT_LOCATION, CLOSE_REVIEW]
+    authorization: IS_EDITOR
+
+database_contract:
+  read_objects:
+    - RHFF_OWNER.VW_APEX_DASHBOARD_KPI
+    - RHFF_OWNER.VW_APEX_FACILITY_DIRECTORY
+    - RHFF_OWNER.VW_APEX_REVIEW_QUEUE
+    - RHFF_OWNER.VW_APEX_TYPE_LOV
+    - RHFF_OWNER.VW_APEX_REASON_LOV
+    - RHFF_OWNER.VW_APEX_DISTRICT_LOV
+  write_api: RHFF_OWNER.PKG_SECURE_FACILITY_API
+  prohibited: [direct table DML, dynamic SQL, stored credentials, manual commits in page processes]
+
+export:
+  status: pending_live_workspace
+  expected_application_export: application_export/f100.sql
+  preferred_source_control_export: application_export/f100/
