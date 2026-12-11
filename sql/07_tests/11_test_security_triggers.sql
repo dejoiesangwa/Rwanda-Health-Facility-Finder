@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Verify append-only audit history and compound holiday auditing.
 -- Connect as: RHFF_OWNER after the denied-audit test.
 

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Create the project data and index tablespaces with bounded growth.
 -- Connect as: SYS AS SYSDBA to the chosen project PDB.
 

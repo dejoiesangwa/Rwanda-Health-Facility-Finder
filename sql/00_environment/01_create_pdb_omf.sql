@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Optionally create the dedicated RHFFPDB from PDB$SEED using OMF.
 -- Connect as: SYS AS SYSDBA to CDB$ROOT.
 -- Skip this script when an existing lecturer-approved PDB will be used.

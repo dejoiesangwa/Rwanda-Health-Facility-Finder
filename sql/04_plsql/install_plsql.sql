@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Install and verify all Build Phase 6 PL/SQL objects.
 -- Connect as: RHFF_OWNER after the complete Phase 5 load.
 

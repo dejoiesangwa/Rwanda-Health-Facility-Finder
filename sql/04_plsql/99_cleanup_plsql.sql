@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- DESTRUCTIVE: Remove only the Phase 6 package and analytical view.
 -- Connect as: RHFF_OWNER. Phase 4 and Phase 5 objects are preserved.
 

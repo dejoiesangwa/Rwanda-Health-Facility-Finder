@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- DESTRUCTIVE: Remove Phase 5 views, staging and application schema objects.
 -- Connect as: RHFF_OWNER to the project PDB.
 -- Phase 4 users, roles and tablespaces are deliberately preserved.

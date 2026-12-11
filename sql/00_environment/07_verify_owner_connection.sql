@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Confirm a direct RHFF_OWNER login reaches the correct PDB.
 -- Connect as: RHFF_OWNER to the project PDB; enter the password interactively.
 

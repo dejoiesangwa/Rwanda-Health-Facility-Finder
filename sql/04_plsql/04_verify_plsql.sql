@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Fail unless the Phase 6 package, grants and analytic view are valid.
 -- Connect as: RHFF_OWNER after all Phase 6 creation scripts.
 

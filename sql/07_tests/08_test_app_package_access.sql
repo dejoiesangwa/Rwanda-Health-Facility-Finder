@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Confirm RHFF_APP can execute the package and read its analytic view.
 -- Connect as: RHFF_APP after Phase 6 installation.
 

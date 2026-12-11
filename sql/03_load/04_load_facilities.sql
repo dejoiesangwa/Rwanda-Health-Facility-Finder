@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Map valid staging rows into the normalized FACILITY table.
 -- Connect as: RHFF_OWNER to the project PDB.
 

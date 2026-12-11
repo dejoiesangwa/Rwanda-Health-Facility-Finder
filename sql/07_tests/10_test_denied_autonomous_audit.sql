@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Prove a denied edit is logged after its business transaction rolls back.
 -- Connect as: RHFF_OWNER after Phase 7 installation.
 

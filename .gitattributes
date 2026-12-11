@@ -9,6 +9,17 @@
 *.geojson text eol=lf
 *.sql text eol=lf
 *.gitkeep text eol=lf
+*.drawio text eol=lf
+*.svg text eol=lf
+*.mjs text eol=lf
+*.ps1 text eol=crlf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Generated submission artifacts must remain byte-for-byte intact.
+*.pdf binary
+*.pptx binary
+*.png binary
 
 # Checksum-controlled source artifacts keep their exact committed bytes.
 data/raw/rwanda.csv binary

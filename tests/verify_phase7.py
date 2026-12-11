@@ -208,7 +208,11 @@ def main() -> int:
     execution_record = read("docs/07_security/execution_record_template.md")
     trace_runbook = read("docs/07_security/trace_tkprof_runbook.md")
     require("Pending live run" in execution_record, "Execution record overstates live Oracle results")
-    require("Pending live run" in trace_runbook, "Trace documentation overstates TKPROF evidence")
+    require("Completed on 10 December 2026" in trace_runbook, "Completed TKPROF evidence is not recorded")
+    require(
+        (REPOSITORY_ROOT / "trace/rhff_phase10_tkprof.txt").is_file(),
+        "Sanitized TKPROF output is missing",
+    )
 
     print(
         "Phase 7 verification passed: schedule/holiday policy, secure facade, "

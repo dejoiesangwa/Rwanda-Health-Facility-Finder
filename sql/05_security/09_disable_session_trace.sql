@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Disable trace immediately after the controlled demonstration.
 -- Connect as: The same user/session that enabled trace.
 

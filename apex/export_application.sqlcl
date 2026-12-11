@@ -3,8 +3,8 @@
 -- Example SQLcl session:
 --   sql /nolog
 --   connect RHFF_APP@<project-service>
---   apex export -applicationid 100
---   apex export -applicationid 100 -split
+--   apex export -applicationid 102
+--   apex export -applicationid 102 -split
 --   exit
 --
 -- The first command creates the complete readable f100.sql export. The second

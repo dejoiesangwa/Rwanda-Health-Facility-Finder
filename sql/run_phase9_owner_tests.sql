@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Run the final owner-side integration and regression suite.
 -- Start from the repository's sql directory while connected as RHFF_OWNER.
 

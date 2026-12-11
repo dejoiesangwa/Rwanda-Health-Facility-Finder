@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Display the Oracle container and storage settings before installation.
 -- Connect as: SYS AS SYSDBA, either to CDB$ROOT or to the intended project PDB.
 

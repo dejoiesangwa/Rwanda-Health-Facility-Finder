@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Fail unless all Phase 7 security objects and grants are valid.
 -- Connect as: RHFF_OWNER after Phase 7 installation.
 

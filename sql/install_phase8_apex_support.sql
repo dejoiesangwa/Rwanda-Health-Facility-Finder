@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Install the database-side contract required by the APEX application.
 -- Connect as: RHFF_OWNER after Phase 7 installation.
 

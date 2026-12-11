@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Prove a failed demonstration can be returned to its clean baseline.
 -- Connect as: RHFF_OWNER after the integrated state verification passes.
 

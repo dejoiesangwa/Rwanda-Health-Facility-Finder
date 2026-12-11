@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Create the read-only and editor database roles.
 -- Connect as: SYS AS SYSDBA to the chosen project PDB.
 

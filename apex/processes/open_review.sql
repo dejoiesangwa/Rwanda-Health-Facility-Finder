@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- APEX page 3 process: OPEN_REVIEW
 -- Point: After Submit; Server-side condition: Request = OPEN_REVIEW
 -- Authorization scheme: IS_EDITOR

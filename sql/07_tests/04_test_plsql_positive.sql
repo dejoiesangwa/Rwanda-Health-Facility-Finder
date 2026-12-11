@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Demonstrate the complete successful review/correction/close workflow.
 -- Connect as: RHFF_OWNER after Phase 6 installation.
 

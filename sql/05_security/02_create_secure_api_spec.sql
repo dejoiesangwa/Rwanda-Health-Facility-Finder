@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Publish the only modifying API granted to the application role.
 -- Connect as: RHFF_OWNER after PKG_RHFF_SECURITY exists.
 

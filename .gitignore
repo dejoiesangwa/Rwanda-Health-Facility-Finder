@@ -13,6 +13,13 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+node_modules/
+.codex-finalizer/
+.presentation-build/
+.presentation-final-render/
+.powerpoint-final-render/
+.pdf-build/
+*.inspect.ndjson
 
 # Oracle and tool-generated local files
 *.log

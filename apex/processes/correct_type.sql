@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- APEX page 5 process: CORRECT_TYPE
 -- Point: After Submit; Server-side condition: Request = CORRECT_TYPE
 -- Authorization scheme: IS_EDITOR

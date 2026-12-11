@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Verify the final integrated Oracle state and regression fixes.
 -- Connect as: RHFF_OWNER after Phases 5 through 8 are installed.
 

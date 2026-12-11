@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- DESTRUCTIVE: Remove only the six Phase 8 APEX contract views.
 -- Connect as: RHFF_OWNER. Earlier schema, packages and security remain.
 

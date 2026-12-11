@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Create the local schema owner and application/demo user.
 -- Connect as: SYS AS SYSDBA to the chosen project PDB.
 -- Passwords are prompted with HIDE, are not echoed, and are never stored in Git.

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Fail unless the Phase 4 tablespaces, users, roles and grants are correct.
 -- Connect as: SYS AS SYSDBA to the chosen project PDB.
 

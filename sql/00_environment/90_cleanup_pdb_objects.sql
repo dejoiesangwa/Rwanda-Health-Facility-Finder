@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- DESTRUCTIVE: Drop project users, roles and tablespaces from the current PDB.
 -- Connect as: SYS AS SYSDBA to the project PDB.
 

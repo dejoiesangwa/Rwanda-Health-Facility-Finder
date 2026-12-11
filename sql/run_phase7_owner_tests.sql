@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Run Phase 7 owner-side security tests in their required order.
 -- Connect as: RHFF_OWNER after Phase 7 installation.
 

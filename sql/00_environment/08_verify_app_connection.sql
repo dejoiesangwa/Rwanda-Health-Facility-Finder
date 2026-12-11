@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Confirm RHFF_APP has its editor role but no schema-creation privilege.
 -- Connect as: RHFF_APP to the project PDB; enter the password interactively.
 

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Prove that the package leaves COMMIT and final ROLLBACK to its caller.
 -- Connect as: RHFF_OWNER after Phase 6 installation.
 

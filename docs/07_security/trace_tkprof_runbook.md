@@ -45,4 +45,9 @@ details.
 
 ## Evidence status
 
-Trace and TKPROF output: **Pending live run**.
+Trace and TKPROF output: **Completed on 10 December 2026**.
+
+The sanitized evidence is stored in `trace/rhff_trace_session.txt` and
+`trace/rhff_phase10_tkprof.txt`. Bind capture was disabled, and the temporary
+direct `ALTER SESSION` privilege used for this controlled trace was revoked as
+soon as the trace ended.

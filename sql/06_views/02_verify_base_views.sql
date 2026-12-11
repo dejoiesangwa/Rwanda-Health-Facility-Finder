@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Verify Phase 5 view validity and read-role grants.
 -- Connect as: RHFF_OWNER to the project PDB.
 

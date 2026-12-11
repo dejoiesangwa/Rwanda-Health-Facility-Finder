@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Publish the small, typed API used by APEX and examination tests.
 -- Connect as: RHFF_OWNER after the complete Phase 5 load.
 

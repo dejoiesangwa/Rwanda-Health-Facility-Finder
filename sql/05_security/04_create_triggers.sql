@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Protect audit history and audit holiday configuration with triggers.
 -- Connect as: RHFF_OWNER after PKG_RHFF_SECURITY exists.
 

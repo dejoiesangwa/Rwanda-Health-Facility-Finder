@@ -20,6 +20,6 @@ and connected to the student's Oracle database.
 ## Build and export
 
 Follow [`docs/08_apex/build_runbook.md`](../docs/08_apex/build_runbook.md).
-The runbook deliberately separates repository preparation from live evidence.
-A generated `f100.sql` or split `f100/` export must come from a real APEX
-workspace; it must never be typed or fabricated by hand.
+The runbook separates reproducible preparation from live evidence. The genuine
+final export from live application 102 is committed as
+`application_export/f102.sql`; it must never be typed or fabricated by hand.

@@ -71,14 +71,14 @@ must leave the baseline data unchanged.
 
 APEX-generated output is the only acceptable export evidence. From App Builder
 use **Export/Import > Export > Application**, choose a complete readable export
-and save it as `apex/application_export/f100.sql` (or the actual application
+and save it as `apex/application_export/f102.sql` (or the actual application
 ID). Oracle SQLcl may be used instead:
 
 ```text
 sql /nolog
 connect RHFF_APP@<project-service>
-apex export -applicationid 100
-apex export -applicationid 100 -split
+apex export -applicationid 102
+apex export -applicationid 102 -split
 exit
 ```
 

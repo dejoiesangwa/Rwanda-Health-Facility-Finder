@@ -1,0 +1,70 @@
+SQL> 
+SQL> alter session set tracefile_identifier = 'RHFF_PHASE10';
+
+Session altered.
+
+Elapsed: 00:00:00.00
+SQL> 
+SQL> begin
+  2    dbms_session.session_trace_enable(
+  3  	 waits => true,
+  4  	 binds => false,
+  5  	 plan_stat => 'ALL_EXECUTIONS'
+  6    );
+  7  end;
+  8  /
+
+PL/SQL procedure successfully completed.
+
+Elapsed: 00:00:01.82
+SQL> 
+SQL> select count(*) as facility_count
+  2  from rhff_owner.vw_facility_directory;
+
+FACILITY_COUNT                                                                                                                                                                                          
+--------------                                                                                                                                                                                          
+           600                                                                                                                                                                                          
+
+1 row selected.
+
+Elapsed: 00:00:01.91
+SQL> 
+SQL> select count(*) as audit_event_count
+  2  from rhff_owner.vw_audit_activity;
+
+AUDIT_EVENT_COUNT                                                                                                                                                                                       
+-----------------                                                                                                                                                                                       
+                2                                                                                                                                                                                       
+
+1 row selected.
+
+Elapsed: 00:00:00.42
+SQL> 
+SQL> select province_name, count(*) as facility_count
+  2  from rhff_owner.vw_facility_directory
+  3  group by province_name
+  4  order by facility_count desc, province_name;
+
+PROVINCE_NAME                                      FACILITY_COUNT                                                                                                                                       
+-------------------------------------------------- --------------                                                                                                                                       
+City of Kigali                                                247                                                                                                                                       
+Southern Province                                              94                                                                                                                                       
+Western Province                                               84                                                                                                                                       
+Eastern Province                                               79                                                                                                                                       
+Northern Province                                              50                                                                                                                                       
+                                                               46                                                                                                                                       
+
+6 rows selected.
+
+Elapsed: 00:00:15.02
+SQL> 
+SQL> begin
+  2    dbms_session.session_trace_disable;
+  3  end;
+  4  /
+
+PL/SQL procedure successfully completed.
+
+Elapsed: 00:00:00.00
+SQL> 
+SQL> spool off

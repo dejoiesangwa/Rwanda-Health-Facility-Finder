@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Enable a short, bind-safe trace for the current demonstration session.
 -- Connect as: RHFF_OWNER or RHFF_APP only for the controlled trace run.
 

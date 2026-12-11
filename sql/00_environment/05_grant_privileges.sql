@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Grant only the privileges needed at this build stage.
 -- Connect as: SYS AS SYSDBA to the chosen project PDB.
 

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Install and verify the complete Phase 7 security layer.
 -- Connect as: RHFF_OWNER after Phase 6 installation.
 

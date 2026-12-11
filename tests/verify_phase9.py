@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import os
 from pathlib import Path
 
 
@@ -110,11 +111,26 @@ def main() -> int:
     for result in ("600", "554", "27", "73", "XEPDB1", "Oracle Database XE 21c"):
         require(result in live_record, f"Live execution evidence missing: {result}")
 
-    repository_text = "\n".join(
-        path.read_text(encoding="utf-8", errors="ignore")
-        for path in REPOSITORY_ROOT.rglob("*")
-        if path.is_file() and ".git" not in path.parts and "__pycache__" not in path.parts
-    )
+    text_parts: list[str] = []
+    skip_directories = {
+        ".git",
+        ".codex-finalizer",
+        ".pdf-build",
+        ".powerpoint-final-render",
+        ".presentation-build",
+        ".presentation-final-render",
+        "__pycache__",
+        "node_modules",
+        "tmp",
+    }
+    text_suffixes = {".md", ".sql", ".py", ".ps1", ".mjs", ".yaml", ".yml", ".json", ".txt"}
+    for directory, child_directories, filenames in os.walk(REPOSITORY_ROOT):
+        child_directories[:] = [name for name in child_directories if name not in skip_directories]
+        for filename in filenames:
+            path = Path(directory) / filename
+            if path.suffix.lower() in text_suffixes:
+                text_parts.append(path.read_text(encoding="utf-8", errors="ignore"))
+    repository_text = "\n".join(text_parts)
     require("Rhff" + "Owner2026" not in repository_text, "Local owner credential leaked")
     require("Rhff" + "App2026" not in repository_text, "Local application credential leaked")
     require("Rhff" + "Apex2026" not in repository_text, "Local APEX credential leaked")

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Confirm RHFF_APP can use only the secure API and approved views.
 -- Connect as: RHFF_APP after Phase 7 owner tests.
 

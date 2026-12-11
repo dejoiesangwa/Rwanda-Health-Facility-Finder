@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Expose approved audit evidence without granting table access.
 -- Connect as: RHFF_OWNER.
 

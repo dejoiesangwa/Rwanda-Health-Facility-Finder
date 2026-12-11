@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Record a reproducible plan for the indexed facility-name search.
 -- Connect as: RHFF_OWNER. This script changes no application data.
 

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Enforce editing policy and preserve autonomous denial evidence.
 -- Connect as: RHFF_OWNER after both supporting packages exist.
 

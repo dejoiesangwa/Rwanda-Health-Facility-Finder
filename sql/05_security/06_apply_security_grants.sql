@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Make the secure facade the application's only modifying API.
 -- Connect as: RHFF_OWNER after all Phase 7 code objects exist.
 

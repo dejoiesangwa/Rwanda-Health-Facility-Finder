@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Prove quote/comment payloads are stored as values, not executed as SQL.
 -- Connect as: RHFF_OWNER after Phase 7 installation.
 

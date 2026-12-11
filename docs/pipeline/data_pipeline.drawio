@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net" modified="2026-12-05T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="rhff-pipeline" name="Data Pipeline">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Rwanda Health Facility Finder data pipeline" style="text;html=1;fontSize=32;fontStyle=1;fontColor=#173C38;" vertex="1" parent="1"><mxGeometry x="60" y="40" width="900" height="50" as="geometry"/></mxCell>
+        <mxCell id="s1" value="1. SOURCE&#xa;HDX Rwanda Healthsites&#xa;ODbL, 1,359 rows&#xa;600-row extract" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E4F3F0;strokeColor=#0B8072;fontSize=18;" vertex="1" parent="1"><mxGeometry x="60" y="150" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="s2" value="2. QUALITY AND DESIGN&#xa;Profile and clean&#xa;UNF to 3NF&#xa;ERD and dictionary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E4F3F0;strokeColor=#0B8072;fontSize=18;" vertex="1" parent="1"><mxGeometry x="430" y="150" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="s3" value="3. ORACLE ENVIRONMENT&#xa;XE 21c, XEPDB1&#xa;Users, roles&#xa;Tablespaces" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E4F3F0;strokeColor=#0B8072;fontSize=18;" vertex="1" parent="1"><mxGeometry x="800" y="150" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="s4" value="4. CLEAN AND LOAD&#xa;Python transport&#xa;Oracle validation&#xa;600 loaded, 0 rejected" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E4F3F0;strokeColor=#0B8072;fontSize=18;" vertex="1" parent="1"><mxGeometry x="1170" y="150" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="s5" value="5. PL/SQL LOGIC&#xa;Typed packages&#xa;Cursors and bulk processing&#xa;Analytics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2E5;strokeColor=#C66A2B;fontSize=18;" vertex="1" parent="1"><mxGeometry x="1170" y="520" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="s6" value="6. SECURITY AND AUDIT&#xa;Schedule and holidays&#xa;Least privilege&#xa;Allowed and denied audit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2E5;strokeColor=#C66A2B;fontSize=18;" vertex="1" parent="1"><mxGeometry x="800" y="520" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="s7" value="7. INNOVATION&#xa;Oracle APEX 24.2&#xa;Secured views&#xa;PL/SQL facade" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2E5;strokeColor=#C66A2B;fontSize=18;" vertex="1" parent="1"><mxGeometry x="430" y="520" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="s8" value="8. VERIFIED RESULTS&#xa;600 facilities&#xa;554 coordinates&#xa;All suites passed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#173C38;strokeColor=#173C38;fontColor=#FFFFFF;fontSize=18;" vertex="1" parent="1"><mxGeometry x="60" y="520" width="300" height="180" as="geometry"/></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#22685F;strokeWidth=3;" edge="1" parent="1" source="s1" target="s2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#22685F;strokeWidth=3;" edge="1" parent="1" source="s2" target="s3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#22685F;strokeWidth=3;" edge="1" parent="1" source="s3" target="s4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#22685F;strokeWidth=3;" edge="1" parent="1" source="s4" target="s5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#22685F;strokeWidth=3;" edge="1" parent="1" source="s5" target="s6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#22685F;strokeWidth=3;" edge="1" parent="1" source="s6" target="s7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#22685F;strokeWidth=3;" edge="1" parent="1" source="s7" target="s8"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

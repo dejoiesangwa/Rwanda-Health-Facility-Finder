@@ -1,0 +1,285 @@
+Rwanda Health Facility Finder - sanitized TKPROF evidence
+Student: Sangwa De Joie (20251SEN209), Group C
+Trace date: 10 December 2026
+Trace controls: waits enabled, bind capture disabled, plan statistics enabled
+Privilege control: temporary direct ALTER SESSION grant revoked immediately after trace
+
+TKPROF: Release 21.0.0.0.0 - Development on Thu Dec 10 19:09:16 2026
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+
+Trace file: <ORACLE_DIAGNOSTIC_TRACE>\xe_ora_6824_RHFF_PHASE10.trc
+Sort options: exeela  fchela  
+********************************************************************************
+count    = number of times OCI procedure was executed
+cpu      = cpu time in seconds executing 
+elapsed  = elapsed time in seconds executing
+disk     = number of physical reads of buffers from disk
+query    = number of buffers gotten for consistent read
+current  = number of buffers gotten in current mode (usually for update)
+rows     = number of rows processed by the fetch or execute call
+********************************************************************************
+
+SQL ID: grwydz59pu6mc Plan Hash: 3684871272
+
+select text 
+from
+ view$ where rowid=:1
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        3      0.00       0.00          0          0          0           0
+Execute      3      0.01       1.74          0          0          0           0
+Fetch        3      0.00       0.00          0          6          0           3
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        9      0.01       1.74          0          6          0           3
+
+Misses in library cache during parse: 1
+Misses in library cache during execute: 1
+Optimizer mode: CHOOSE
+Parsing user id: SYS   (recursive depth: 1)
+Number of plan statistics captured: 3
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+         1          1          1  TABLE ACCESS BY USER ROWID VIEW$ (cr=1 pr=0 pw=0 time=40 us starts=1 cost=1 size=15 card=1)
+
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  PGA memory operation                            3        0.00          0.00
+********************************************************************************
+
+begin
+  dbms_session.session_trace_enable(
+    waits => true,
+    binds => false,
+    plan_stat => 'ALL_EXECUTIONS'
+  );
+end;
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        0      0.00       0.00          0          0          0           0
+Execute      1      0.00       1.60          0          0          0           1
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        1      0.00       1.60          0          0          0           1
+
+Misses in library cache during parse: 0
+Optimizer mode: ALL_ROWS
+Parsing user id: 131  
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       1        0.00          0.00
+  SQL*Net message from client                     1        0.00          0.00
+  PGA memory operation                            2        0.00          0.00
+********************************************************************************
+
+SQL ID: 47r1y8yn34jmj Plan Hash: 2191121161
+
+select default$ 
+from
+ col$ where rowid=:1
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.14          0          0          0           0
+Execute      1      0.00       0.27          0          0          0           0
+Fetch        1      0.00       0.00          0          2          0           1
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        3      0.00       0.41          0          2          0           1
+
+Misses in library cache during parse: 1
+Misses in library cache during execute: 1
+Optimizer mode: CHOOSE
+Parsing user id: SYS   (recursive depth: 1)
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+         1          1          1  TABLE ACCESS BY USER ROWID COL$ (cr=1 pr=0 pw=0 time=21 us starts=1 cost=1 size=15 card=1)
+
+********************************************************************************
+
+select province_name, count(*) as facility_count
+from rhff_owner.vw_facility_directory
+group by province_name
+order by facility_count desc, province_name
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.01      14.81          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        2      0.00       0.20          0         31          0           6
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        4      0.01      15.01          0         31          0           6
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 131  
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+         6          6          6  SORT ORDER BY (cr=31 pr=0 pw=0 time=202628 us starts=1 cost=11 size=145 card=5)
+         6          6          6   HASH GROUP BY (cr=31 pr=0 pw=0 time=202589 us starts=1 cost=11 size=145 card=5)
+       600        600        600    HASH JOIN RIGHT OUTER (cr=31 pr=0 pw=0 time=202374 us starts=1 cost=9 size=17400 card=600)
+         5          5          5     VIEW  index$_join$_007 (cr=8 pr=0 pw=0 time=77759 us starts=1 cost=2 size=100 card=5)
+         5          5          5      HASH JOIN  (cr=8 pr=0 pw=0 time=77758 us starts=1)
+         5          5          5       INDEX FAST FULL SCAN PK_PROVINCE (cr=4 pr=0 pw=0 time=83 us starts=1 cost=1 size=100 card=5)(object id 77617)
+         5          5          5       INDEX FAST FULL SCAN UQ_PROVINCE_NAME (cr=4 pr=0 pw=0 time=34 us starts=1 cost=1 size=100 card=5)(object id 77619)
+       600        600        600     HASH JOIN RIGHT OUTER (cr=23 pr=0 pw=0 time=37385 us starts=1 cost=7 size=5400 card=600)
+        30         30         30      VIEW  index$_join$_005 (cr=8 pr=0 pw=0 time=4062 us starts=1 cost=2 size=180 card=30)
+        30         30         30       HASH JOIN  (cr=8 pr=0 pw=0 time=3999 us starts=1)
+        30         30         30        INDEX FAST FULL SCAN IDX_DISTRICT_PROVINCE (cr=4 pr=0 pw=0 time=219 us starts=1 cost=1 size=180 card=30)(object id 77655)
+        30         30         30        INDEX FAST FULL SCAN PK_DISTRICT (cr=4 pr=0 pw=0 time=84 us starts=1 cost=1 size=180 card=30)(object id 77621)
+       600        600        600      TABLE ACCESS FULL FACILITY (cr=15 pr=0 pw=0 time=30374 us starts=1 cost=5 size=1800 card=600)
+
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  PGA memory operation                           44        0.00          0.00
+  SQL*Net message to client                       2        0.00          0.00
+  SQL*Net message from client                     2        0.00          0.00
+********************************************************************************
+
+begin
+  dbms_session.session_trace_disable;
+end;
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.01       0.00          0          0          0           1
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.01       0.00          0          0          0           1
+
+Misses in library cache during parse: 0
+Optimizer mode: ALL_ROWS
+Parsing user id: 131  
+********************************************************************************
+
+select count(*) as facility_count
+from rhff_owner.vw_facility_directory
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        2      0.00       0.00          0          8          0           1
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        4      0.00       0.00          0          8          0           1
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 131  
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+         1          1          1  SORT AGGREGATE (cr=8 pr=0 pw=0 time=135 us starts=1)
+       600        600        600   INDEX FAST FULL SCAN PK_FACILITY (cr=8 pr=0 pw=0 time=52 us starts=1 cost=2 size=0 card=600)(object id 77629)
+
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       2        0.00          0.00
+  SQL*Net message from client                     2        0.00          0.00
+********************************************************************************
+
+select count(*) as audit_event_count
+from rhff_owner.vw_audit_activity
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        2      0.00       0.00          0          1          0           1
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        4      0.00       0.00          0          1          0           1
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 131  
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+         1          1          1  SORT AGGREGATE (cr=1 pr=0 pw=0 time=39 us starts=1)
+         2          2          2   INDEX FULL SCAN IDX_AUDIT_EVENT_TIME (cr=1 pr=0 pw=0 time=28 us starts=1 cost=1 size=0 card=2)(object id 77662)
+
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       2        0.00          0.00
+  SQL*Net message from client                     2        0.00          0.00
+  PGA memory operation                            4        0.00          0.00
+
+
+
+********************************************************************************
+
+OVERALL TOTALS FOR ALL NON-RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        4      0.01      14.82          0          0          0           0
+Execute      5      0.01       1.60          0          0          0           2
+Fetch        6      0.00       0.20          0         40          0           8
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total       15      0.03      16.63          0         40          0          10
+
+Misses in library cache during parse: 3
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  SQL*Net message to client                       7        0.00          0.00
+  SQL*Net message from client                     7        0.00          0.00
+  PGA memory operation                           54        0.00          0.00
+
+
+OVERALL TOTALS FOR ALL RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        4      0.00       0.14          0          0          0           0
+Execute      4      0.01       2.01          0          0          0           0
+Fetch        4      0.00       0.00          0          8          0           4
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total       12      0.01       2.16          0          8          0           4
+
+Misses in library cache during parse: 2
+Misses in library cache during execute: 2
+
+Elapsed times include waiting on following events:
+  Event waited on                             Times   Max. Wait  Total Waited
+  ----------------------------------------   Waited  ----------  ------------
+  PGA memory operation                            1        0.00          0.00
+
+    5  user  SQL statements in session.
+    4  internal SQL statements in session.
+    9  SQL statements in session.
+********************************************************************************
+Trace file: <ORACLE_DIAGNOSTIC_TRACE>\xe_ora_6824_RHFF_PHASE10.trc
+Trace file compatibility: 12.2.0.0
+Sort options: exeela  fchela  
+       1  session in tracefile.
+       5  user  SQL statements in trace file.
+       4  internal SQL statements in trace file.
+       9  SQL statements in trace file.
+       7  unique SQL statements in trace file.
+     219  lines in trace file.
+      17  elapsed seconds in trace file.
+
+

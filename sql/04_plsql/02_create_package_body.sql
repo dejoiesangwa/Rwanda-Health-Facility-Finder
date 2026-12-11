@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Implement review workflow, typed corrections, audit and PL/SQL features.
 -- Connect as: RHFF_OWNER after the package specification exists.
 

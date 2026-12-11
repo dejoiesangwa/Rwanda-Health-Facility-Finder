@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Verify the final least-privilege application connection.
 -- Start from the repository's sql directory while connected as RHFF_APP.
 

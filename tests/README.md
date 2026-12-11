@@ -24,3 +24,8 @@ Oracle regression fixes, performance-plan evidence, sanitized live execution
 record and absence of the local temporary credentials. The executable owner
 and application integration suites are in `sql/08_integration/` and the two
 `sql/run_phase9_*_tests.sql` entry points.
+
+`verify_phase10.py` checks the final README and guides, exact 600-row prepared
+dataset, genuine application 102 export, live screenshots, diagrams, PDF,
+exactly ten presentation slides with notes, required SQL headers, sanitized
+TKPROF evidence and repository secret controls.

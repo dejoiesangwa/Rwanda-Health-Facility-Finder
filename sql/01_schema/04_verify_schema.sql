@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Assert the approved eight-table schema, sequences and indexes.
 -- Connect as: RHFF_OWNER to the project PDB.
 

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Exercise the secure open/correct/close workflow as one rollback-only test.
 -- Connect as: RHFF_OWNER after Phase 7 security and Phase 8 views are installed.
 

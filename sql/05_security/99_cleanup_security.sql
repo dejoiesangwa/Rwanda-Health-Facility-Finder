@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- DESTRUCTIVE: Remove only Phase 7 security objects and restore Phase 6 access.
 -- Connect as: RHFF_OWNER. Schema, data and Phase 6 core package are preserved.
 

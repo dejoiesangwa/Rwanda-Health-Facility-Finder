@@ -1,10 +1,10 @@
 # Project status
 
-Last updated: 4 December 2026
+Last updated: 10 December 2026
 
 ## Active milestone
 
-Build Phase 9 — Integration and complete testing
+Build Phase 10 — Final documentation, innovation and presentation — COMPLETE
 
 ## Completed Phase 1 controls
 
@@ -143,8 +143,8 @@ Build Phase 9 — Integration and complete testing
 - [x] Automated Phase 8 static verification implemented
 - [x] Oracle APEX 24.2 and ORDS 26.3.1 installed and validated locally
 - [x] `RHFF_WORKSPACE` created for `RHFF_APP` with editor and visitor accounts
-- [ ] Live APEX workspace build and editor/visitor smoke tests recorded
-- [ ] Genuine APEX-generated complete and split exports committed
+- [x] Live APEX application built and live pages captured through ORDS
+- [x] Genuine APEX-generated complete export committed for application 102
 
 ## Phase 9 completion checklist
 
@@ -173,14 +173,22 @@ Build Phase 9 — Integration and complete testing
 | 5. Schema and data loading | Complete | Normalized schema and reproducible 600-row load |
 | 6. PL/SQL business logic | Complete | Tested package API and window analytics |
 | 7. Security, triggers and auditing | Complete | Restricted, least-privilege and auditable operations |
-| 8. Oracle APEX interface | Database/runtime installed; live workspace app/export pending | Five-page search and secure review interface contract |
+| 8. Oracle APEX interface | Complete | Five-page live APEX 24.2 application and genuine export |
 | 9. Integration and complete testing | Complete | Live-tested 600-row Oracle system and recovery evidence |
-| 10. Final documentation and presentation | Not started | Submission and demonstration package |
+| 10. Final documentation and presentation | Complete | README, PDF, live APEX evidence, pipeline and ten-slide defense deck |
 
-## Current verification items
+## Phase 10 completion checklist
 
-The following are intentionally deferred to the remaining interface/final phase:
+- [x] Final README, dataset card, research log and proposal evidence organized
+- [x] ERD, business-process and eight-stage pipeline images generated
+- [x] Live Oracle APEX 24.2 application 102 verified and exported
+- [x] Four sanitized live APEX screenshots committed
+- [x] Phase VI security report PDF generated and visually checked
+- [x] Sanitized SQL Trace and TKPROF evidence generated with bind capture off
+- [x] Exactly ten presentation slides built, validated and rendered in PowerPoint
+- [x] Installation guide, user guide, demo script and defense questions completed
+- [x] Required student/project headers added to every SQL script
+- [x] Automated Phase 10 repository verification added
 
-- Live APEX workspace application ID, visitor/editor smoke-test evidence and generated export
-- Optional sanitized SQL Trace/TKPROF capture if the lecturer requests the file evidence
-- Final documentation, presentation, screenshots and demonstration rehearsal
+The only remaining human activity is the student's spoken rehearsal on the
+computer that will be used during the examination.

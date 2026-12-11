@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- DESTRUCTIVE: Drop RHFFPDB and all of its data files.
 -- Connect as: SYS AS SYSDBA to CDB$ROOT.
 -- Never run this for a lecturer-provided or shared PDB.

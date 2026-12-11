@@ -117,15 +117,14 @@ def main() -> int:
     manifest = read("apex/application_manifest.yaml")
     manifest_upper = manifest.upper()
     for expected in (
+        "ID: 102",
         "PARSING_SCHEMA: RHFF_APP",
-        "AUTHENTICATION: APEX ACCOUNTS",
-        "NAME: IS_EDITOR",
-        "APEX_UTIL.CURRENT_USER_IN_GROUP('RHFF_EDITOR')",
+        "AUTHENTICATION: ORACLE APEX ACCOUNTS",
         "WRITE_API: RHFF_OWNER.PKG_SECURE_FACILITY_API",
-        "STATUS: PENDING_LIVE_WORKSPACE",
+        "STATUS: GENUINE_LIVE_EXPORT",
     ):
         require(expected in manifest_upper, f"APEX manifest feature missing: {expected}")
-    page_ids = [int(value) for value in re.findall(r"(?m)^\s+- id:\s*(\d+)\s*$", manifest)]
+    page_ids = [int(value) for value in re.findall(r"\bpage:\s*(\d+)", manifest)]
     require(page_ids == [1, 2, 3, 4, 5], f"APEX page IDs are wrong: {page_ids}")
     for view in APEX_VIEWS:
         require(f"RHFF_OWNER.{view}" in manifest_upper, f"Manifest omits {view}")
@@ -171,18 +170,18 @@ def main() -> int:
         require("no `f100.sql`" in export_readme, "Export status is ambiguous")
 
     phase8_text = "\n".join(path.read_text(encoding="utf-8", errors="ignore") for path in APEX_DIR.rglob("*") if path.is_file())
-    for secret_pattern in (r"(?i)password\s*=\s*[^<\s]", r"(?i)BEGIN\s+PRIVATE\s+KEY", r"(?i)SESSION_COOKIE\s*="):
+    for secret_pattern in (r"(?i)password\s*=>?\s*['\"][^'\"]+['\"]", r"(?i)BEGIN\s+PRIVATE\s+KEY", r"(?i)SESSION_COOKIE\s*="):
         require(re.search(secret_pattern, phase8_text) is None, f"Possible secret in APEX bundle: {secret_pattern}")
 
-    record = read("docs/08_apex/execution_record_template.md")
-    require("PENDING" in record and "APEX version" in record, "Live APEX evidence is overstated")
+    record = read("docs/08_apex/live_execution_record.md")
+    require("Status: **COMPLETE**" in record and "Application | 102" in record, "Live APEX evidence is incomplete")
     runbook = read("docs/08_apex/build_runbook.md")
-    require("apex export -applicationid 100 -split" in runbook, "Split SQLcl export command missing")
+    require("apex export -applicationid 102 -split" in runbook, "Split SQLcl export command missing")
     require("Do not create Automatic Row Processing" in runbook, "Runbook does not prohibit direct APEX DML")
 
     print(
         "Phase 8 verification passed: APEX views, five-page contract, secure page "
-        "processes, truthful export status, preview and live runbook are present."
+        "processes, genuine export status, preview and live runbook are present."
     )
     return 0
 

@@ -1,0 +1,23 @@
+<mxfile host="app.diagrams.net" modified="2026-12-05T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="rhff-process" name="Facility Review Process">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1600" pageHeight="900">
+      <root><mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="v" value="VISITOR" style="swimlane;html=1;horizontal=0;startSize=180;fillColor=#E4F3F0;strokeColor=#0B8072;fontSize=20;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="100" width="1460" height="200" as="geometry"/></mxCell>
+        <mxCell id="e" value="DIRECTORY EDITOR" style="swimlane;html=1;horizontal=0;startSize=180;fillColor=#FFF2E5;strokeColor=#C66A2B;fontSize=20;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="320" width="1460" height="200" as="geometry"/></mxCell>
+        <mxCell id="d" value="ORACLE DATABASE" style="swimlane;html=1;horizontal=0;startSize=180;fillColor=#E8EDF4;strokeColor=#667A99;fontSize=20;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="540" width="1460" height="230" as="geometry"/></mxCell>
+        <mxCell id="search" value="Search directory" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="260" y="155" width="250" height="90" as="geometry"/></mxCell>
+        <mxCell id="view" value="View facility details" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="690" y="155" width="250" height="90" as="geometry"/></mxCell>
+        <mxCell id="flag" value="Flag data issue" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="260" y="375" width="250" height="90" as="geometry"/></mxCell>
+        <mxCell id="correct" value="Apply typed correction" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="650" y="375" width="250" height="90" as="geometry"/></mxCell>
+        <mxCell id="close" value="Resolve or dismiss review" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="1040" y="375" width="250" height="90" as="geometry"/></mxCell>
+        <mxCell id="policy" value="Check schedule and holiday" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="260" y="610" width="250" height="100" as="geometry"/></mxCell>
+        <mxCell id="rules" value="Validate IDs, values and status" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="650" y="610" width="250" height="100" as="geometry"/></mxCell>
+        <mxCell id="audit" value="Record allowed or denied audit" style="rounded=1;whiteSpace=wrap;html=1;fontSize=18;fillColor=#173C38;fontColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="1040" y="610" width="250" height="100" as="geometry"/></mxCell>
+        <mxCell id="a1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeWidth=3;strokeColor=#245E57;" edge="1" parent="1" source="search" target="view"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeWidth=3;strokeColor=#245E57;" edge="1" parent="1" source="flag" target="policy"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeWidth=3;strokeColor=#245E57;" edge="1" parent="1" source="policy" target="rules"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="a4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeWidth=3;strokeColor=#245E57;" edge="1" parent="1" source="rules" target="audit"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

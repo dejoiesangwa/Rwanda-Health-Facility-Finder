@@ -1,4 +1,7 @@
-# Phase 8 live execution record
+# Phase 8 live execution record template
+
+This pre-build template is retained for reproducibility. The completed record
+is `live_execution_record.md`.
 
 Status: **PLATFORM VERIFIED — application pages, smoke tests and export pending.**
 

@@ -1,3 +1,5 @@
+-- Student: Sangwa De Joie (20251SEN209), Group C
+-- Project: Rwanda Health Facility Finder
 -- Purpose: Validate, normalize, load, report and reconcile the staged data.
 -- Connect as: RHFF_OWNER after the Python loader has staged exactly 600 rows.
 
